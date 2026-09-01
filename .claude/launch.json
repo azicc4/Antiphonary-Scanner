@@ -1,0 +1,14 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "chant-scanner",
+      "runtimeExecutable": "C:\\Users\\Sir Adam Ziccardi\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+      "runtimeArgs": [
+        "antiphonary/editor/server.py"
+      ],
+      "port": 8531,
+      "autoPort": true
+    }
+  ]
+}

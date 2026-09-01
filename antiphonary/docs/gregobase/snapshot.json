@@ -1,0 +1,3795 @@
+{
+  "fetched_at": "2026-08-31T21:50:32+00:00",
+  "sources": {
+    "53": {
+      "book": "ar1",
+      "title": "Sources - 2020 - Solesmes - Antiphonale Romanum I",
+      "url": "https://gregobase.selapa.net/source.php?id=53",
+      "entries": [
+        {
+          "page_raw": "3",
+          "page": 3,
+          "sequence": 1,
+          "chant_id": 15746,
+          "usage": "an",
+          "incipit": "Regem venturum Dominum"
+        },
+        {
+          "page_raw": "3",
+          "page": 3,
+          "sequence": 2,
+          "chant_id": 15711,
+          "usage": "hy",
+          "incipit": "Vox clara ecce intonat"
+        },
+        {
+          "page_raw": "5",
+          "page": 5,
+          "sequence": 1,
+          "chant_id": 4412,
+          "usage": "an",
+          "incipit": "In illa die"
+        },
+        {
+          "page_raw": "6",
+          "page": 6,
+          "sequence": 1,
+          "chant_id": 4443,
+          "usage": "an",
+          "incipit": "Montes et colles"
+        },
+        {
+          "page_raw": "8",
+          "page": 8,
+          "sequence": 1,
+          "chant_id": 4375,
+          "usage": "an",
+          "incipit": "Ecce veniet Propheta magnus"
+        },
+        {
+          "page_raw": "9",
+          "page": 9,
+          "sequence": 1,
+          "chant_id": 4354,
+          "usage": "rb",
+          "incipit": "Christe Fili Dei vivi"
+        },
+        {
+          "page_raw": "9",
+          "page": 9,
+          "sequence": 2,
+          "chant_id": 4376,
+          "usage": "an",
+          "incipit": "Dies Domini sicut fur"
+        },
+        {
+          "page_raw": "10",
+          "page": 10,
+          "sequence": 1,
+          "chant_id": 4439,
+          "usage": "an",
+          "incipit": "Sicut fulgur exit"
+        },
+        {
+          "page_raw": "10",
+          "page": 10,
+          "sequence": 2,
+          "chant_id": 4408,
+          "usage": "an",
+          "incipit": "Vigilate itaque"
+        },
+        {
+          "page_raw": "12",
+          "page": 12,
+          "sequence": 1,
+          "chant_id": 4358,
+          "usage": "an",
+          "incipit": "Urbs fortitudinis nostrae"
+        },
+        {
+          "page_raw": "14",
+          "page": 14,
+          "sequence": 1,
+          "chant_id": 4444,
+          "usage": "an",
+          "incipit": "Omnes sitientes"
+        },
+        {
+          "page_raw": "15",
+          "page": 15,
+          "sequence": 1,
+          "chant_id": 4378,
+          "usage": "an",
+          "incipit": "Ecce Dominus noster... ut illuminet"
+        },
+        {
+          "page_raw": "16",
+          "page": 16,
+          "sequence": 1,
+          "chant_id": 4387,
+          "usage": "an",
+          "incipit": "Vox clamantis in eremo"
+        },
+        {
+          "page_raw": "17",
+          "page": 17,
+          "sequence": 1,
+          "chant_id": 4437,
+          "usage": "an",
+          "incipit": "Ecce mitto angelum meum"
+        },
+        {
+          "page_raw": "17",
+          "page": 17,
+          "sequence": 2,
+          "chant_id": 4432,
+          "usage": "an",
+          "incipit": "Factum est verbum Domini"
+        },
+        {
+          "page_raw": "19",
+          "page": 19,
+          "sequence": 1,
+          "chant_id": 4346,
+          "usage": "an",
+          "incipit": "Veniet Dominus et non"
+        },
+        {
+          "page_raw": "20",
+          "page": 20,
+          "sequence": 1,
+          "chant_id": 4399,
+          "usage": "an",
+          "incipit": "Montes et omnes"
+        },
+        {
+          "page_raw": "22",
+          "page": 22,
+          "sequence": 1,
+          "chant_id": 4410,
+          "usage": "an",
+          "incipit": "Dabo in Sion"
+        },
+        {
+          "page_raw": "23",
+          "page": 23,
+          "sequence": 1,
+          "chant_id": 4413,
+          "usage": "an",
+          "incipit": "Ioannes autem"
+        },
+        {
+          "page_raw": "24",
+          "page": 24,
+          "sequence": 1,
+          "chant_id": 4433,
+          "usage": "an",
+          "incipit": "Gaudete in Domino"
+        },
+        {
+          "page_raw": "24",
+          "page": 24,
+          "sequence": 2,
+          "chant_id": 4389,
+          "usage": "an",
+          "incipit": "Miserunt Iudaei"
+        },
+        {
+          "page_raw": "26",
+          "page": 26,
+          "sequence": 1,
+          "chant_id": 4243,
+          "usage": "hy",
+          "incipit": "Magnis prophetae"
+        },
+        {
+          "page_raw": "26",
+          "page": 26,
+          "sequence": 2,
+          "chant_id": 15747,
+          "usage": "an",
+          "incipit": "Prope est iam Dominus"
+        },
+        {
+          "page_raw": "28",
+          "page": 28,
+          "sequence": 1,
+          "chant_id": 4435,
+          "usage": "an",
+          "incipit": "Canite tuba"
+        },
+        {
+          "page_raw": "30",
+          "page": 30,
+          "sequence": 1,
+          "chant_id": 4351,
+          "usage": "an",
+          "incipit": "Dominus veniet occurrite"
+        },
+        {
+          "page_raw": "31",
+          "page": 31,
+          "sequence": 1,
+          "chant_id": 4423,
+          "usage": "an",
+          "incipit": "Omnipotens Sermo"
+        },
+        {
+          "page_raw": "32",
+          "page": 32,
+          "sequence": 1,
+          "chant_id": 4431,
+          "usage": "an",
+          "incipit": "Cum esset desponsata (T. Adventus)"
+        },
+        {
+          "page_raw": "33",
+          "page": 33,
+          "sequence": 1,
+          "chant_id": 4427,
+          "usage": "an",
+          "incipit": "Ex quo facta est"
+        },
+        {
+          "page_raw": "33",
+          "page": 33,
+          "sequence": 2,
+          "chant_id": 4347,
+          "usage": "an",
+          "incipit": "Quomodo fiet istud"
+        },
+        {
+          "page_raw": "35",
+          "page": 35,
+          "sequence": 1,
+          "chant_id": 4467,
+          "usage": "an",
+          "incipit": "Ecce completa sunt"
+        },
+        {
+          "page_raw": "35",
+          "page": 35,
+          "sequence": 2,
+          "chant_id": 4454,
+          "usage": "an",
+          "incipit": "Nolite timere"
+        },
+        {
+          "page_raw": "35",
+          "page": 35,
+          "sequence": 3,
+          "chant_id": 4469,
+          "usage": "an",
+          "incipit": "Scitote quia prope"
+        },
+        {
+          "page_raw": "36",
+          "page": 36,
+          "sequence": 1,
+          "chant_id": 15748,
+          "usage": "an",
+          "incipit": "Hodie scietis (Ad invitatorium)"
+        },
+        {
+          "page_raw": "36",
+          "page": 36,
+          "sequence": 2,
+          "chant_id": 4455,
+          "usage": "an",
+          "incipit": "Tu Bethlehem"
+        },
+        {
+          "page_raw": "38",
+          "page": 38,
+          "sequence": 1,
+          "chant_id": 9230,
+          "usage": "an",
+          "incipit": "Levato capita vestra"
+        },
+        {
+          "page_raw": "39",
+          "page": 39,
+          "sequence": 1,
+          "chant_id": 4456,
+          "usage": "an",
+          "incipit": "Crastina erit vobis"
+        },
+        {
+          "page_raw": "40",
+          "page": 40,
+          "sequence": 1,
+          "chant_id": 15749,
+          "usage": "rb",
+          "incipit": "Crastina die Delebitur"
+        },
+        {
+          "page_raw": "41",
+          "page": 41,
+          "sequence": 1,
+          "chant_id": 4471,
+          "usage": "an",
+          "incipit": "Completi sunt"
+        },
+        {
+          "page_raw": "42",
+          "page": 42,
+          "sequence": 1,
+          "chant_id": 15754,
+          "usage": "hy",
+          "incipit": "A solis ortus"
+        },
+        {
+          "page_raw": "42",
+          "page": 42,
+          "sequence": 2,
+          "chant_id": 15753,
+          "usage": "an",
+          "incipit": "Christus natus est nobis"
+        },
+        {
+          "page_raw": "44",
+          "page": 44,
+          "sequence": 1,
+          "chant_id": 15755,
+          "usage": "an",
+          "incipit": "Quem vidistis"
+        },
+        {
+          "page_raw": "45",
+          "page": 45,
+          "sequence": 1,
+          "chant_id": 15756,
+          "usage": "an",
+          "incipit": "Angelus ad pastores"
+        },
+        {
+          "page_raw": "47",
+          "page": 47,
+          "sequence": 1,
+          "chant_id": 15758,
+          "usage": "an",
+          "incipit": "Parvulus filius"
+        },
+        {
+          "page_raw": "48",
+          "page": 48,
+          "sequence": 1,
+          "chant_id": 15759,
+          "usage": "rb",
+          "incipit": "Notum fecit Dominus"
+        },
+        {
+          "page_raw": "49",
+          "page": 49,
+          "sequence": 1,
+          "chant_id": 15760,
+          "usage": "an",
+          "incipit": "Gloria in excelsis Deo"
+        },
+        {
+          "page_raw": "51",
+          "page": 51,
+          "sequence": 1,
+          "chant_id": 15763,
+          "usage": "hy",
+          "incipit": "Christe splendor Patris"
+        },
+        {
+          "page_raw": "51",
+          "page": 51,
+          "sequence": 2,
+          "chant_id": 15762,
+          "usage": "an",
+          "incipit": "Christum Dei Filium Mariae"
+        },
+        {
+          "page_raw": "53",
+          "page": 53,
+          "sequence": 1,
+          "chant_id": 15764,
+          "usage": "an",
+          "incipit": "Ibant parentes"
+        },
+        {
+          "page_raw": "53",
+          "page": 53,
+          "sequence": 2,
+          "chant_id": 15765,
+          "usage": "an",
+          "incipit": "Puer Iesus crescebat"
+        },
+        {
+          "page_raw": "55",
+          "page": 55,
+          "sequence": 1,
+          "chant_id": 8339,
+          "usage": "an",
+          "incipit": "Erat Ioseph et Mater Iesu"
+        },
+        {
+          "page_raw": "55",
+          "page": 55,
+          "sequence": 2,
+          "chant_id": 16718,
+          "usage": "an",
+          "incipit": "Erat Ioseph et Mater Iesu"
+        },
+        {
+          "page_raw": "56",
+          "page": 56,
+          "sequence": 1,
+          "chant_id": 8430,
+          "usage": "rb",
+          "incipit": "Christe Fili Dei vivi"
+        },
+        {
+          "page_raw": "56",
+          "page": 56,
+          "sequence": 2,
+          "chant_id": 15766,
+          "usage": "an",
+          "incipit": "Et ut perfecerunt"
+        },
+        {
+          "page_raw": "58",
+          "page": 58,
+          "sequence": 1,
+          "chant_id": 15769,
+          "usage": "hy",
+          "incipit": "Fit porta Christi"
+        },
+        {
+          "page_raw": "58",
+          "page": 58,
+          "sequence": 2,
+          "chant_id": 15768,
+          "usage": "an",
+          "incipit": "Maternitatem Virginis"
+        },
+        {
+          "page_raw": "60",
+          "page": 60,
+          "sequence": 1,
+          "chant_id": 15770,
+          "usage": "an",
+          "incipit": "Germinavit radix"
+        },
+        {
+          "page_raw": "61",
+          "page": 61,
+          "sequence": 1,
+          "chant_id": 15771,
+          "usage": "an",
+          "incipit": "Ecce Maria genuit"
+        },
+        {
+          "page_raw": "62",
+          "page": 62,
+          "sequence": 1,
+          "chant_id": 16737,
+          "usage": "an",
+          "incipit": "Genuit puerpera Regem"
+        },
+        {
+          "page_raw": "63",
+          "page": 63,
+          "sequence": 1,
+          "chant_id": 15772,
+          "usage": "an",
+          "incipit": "Genuit puerpera"
+        },
+        {
+          "page_raw": "64",
+          "page": 64,
+          "sequence": 1,
+          "chant_id": 18115,
+          "usage": "an",
+          "incipit": "Mirabile mysterium"
+        },
+        {
+          "page_raw": "64",
+          "page": 64,
+          "sequence": 2,
+          "chant_id": 15759,
+          "usage": "rb",
+          "incipit": "Notum fecit Dominus"
+        },
+        {
+          "page_raw": "66",
+          "page": 66,
+          "sequence": 1,
+          "chant_id": 18116,
+          "usage": "an",
+          "incipit": "Christus natus est nobis"
+        },
+        {
+          "page_raw": "66",
+          "page": 66,
+          "sequence": 2,
+          "chant_id": 18117,
+          "usage": "an",
+          "incipit": "Lux orta es super nos"
+        },
+        {
+          "page_raw": "68",
+          "page": 68,
+          "sequence": 1,
+          "chant_id": 11117,
+          "usage": "an",
+          "incipit": "Hymnum dicamus"
+        },
+        {
+          "page_raw": "69",
+          "page": 69,
+          "sequence": 1,
+          "chant_id": 18118,
+          "usage": null,
+          "incipit": "Populo qui ambulabat"
+        },
+        {
+          "page_raw": "70",
+          "page": 70,
+          "sequence": 1,
+          "chant_id": 18119,
+          "usage": "rb",
+          "incipit": "Christe Fili Dei vivi ... Qui natus es"
+        },
+        {
+          "page_raw": "87",
+          "page": 87,
+          "sequence": 1,
+          "chant_id": 16810,
+          "usage": "rb",
+          "incipit": "Christe Fili Dei vivi ... Qui hódie"
+        },
+        {
+          "page_raw": "130",
+          "page": 130,
+          "sequence": 1,
+          "chant_id": 17765,
+          "usage": "rb",
+          "incipit": "Redimisti nos Domine"
+        },
+        {
+          "page_raw": "140",
+          "page": 140,
+          "sequence": 1,
+          "chant_id": 17747,
+          "usage": "hy",
+          "incipit": "Tibi Redemptor omnium"
+        },
+        {
+          "page_raw": "143",
+          "page": 143,
+          "sequence": 1,
+          "chant_id": 14472,
+          "usage": "an",
+          "incipit": "A porta inferi"
+        },
+        {
+          "page_raw": "151",
+          "page": 151,
+          "sequence": 1,
+          "chant_id": 15723,
+          "usage": "an",
+          "incipit": "Surrexit Christus et illuxit"
+        },
+        {
+          "page_raw": "152",
+          "page": 152,
+          "sequence": 1,
+          "chant_id": 17892,
+          "usage": "an",
+          "incipit": "Redemptor noster"
+        },
+        {
+          "page_raw": "154",
+          "page": 154,
+          "sequence": 1,
+          "chant_id": 17893,
+          "usage": "an",
+          "incipit": "Haec dies quam fecit"
+        },
+        {
+          "page_raw": "207",
+          "page": 207,
+          "sequence": 1,
+          "chant_id": 17805,
+          "usage": "an",
+          "incipit": "Advenit ignis divinus"
+        },
+        {
+          "page_raw": "214",
+          "page": 214,
+          "sequence": 1,
+          "chant_id": 9182,
+          "usage": "an",
+          "incipit": "Ecce Agnus Dei"
+        },
+        {
+          "page_raw": "214",
+          "page": 214,
+          "sequence": 2,
+          "chant_id": 15761,
+          "usage": "an",
+          "incipit": "Venite exsultemus E"
+        },
+        {
+          "page_raw": "215",
+          "page": 215,
+          "sequence": 1,
+          "chant_id": 8464,
+          "usage": "an",
+          "incipit": "Agite paenitentiam"
+        },
+        {
+          "page_raw": "283",
+          "page": 283,
+          "sequence": 1,
+          "chant_id": 16420,
+          "usage": "an",
+          "incipit": "Sacerdotes sancti"
+        },
+        {
+          "page_raw": "290",
+          "page": 290,
+          "sequence": 1,
+          "chant_id": 20699,
+          "usage": "an",
+          "incipit": "In die magno"
+        },
+        {
+          "page_raw": "291",
+          "page": 291,
+          "sequence": 1,
+          "chant_id": 20701,
+          "usage": "an",
+          "incipit": "Venite ad me"
+        },
+        {
+          "page_raw": "293",
+          "page": 293,
+          "sequence": 1,
+          "chant_id": 20702,
+          "usage": "an",
+          "incipit": "Fili praebe mihi"
+        },
+        {
+          "page_raw": "298",
+          "page": 298,
+          "sequence": 1,
+          "chant_id": 16111,
+          "usage": "an",
+          "incipit": "Ecce vir Oriens"
+        },
+        {
+          "page_raw": "299",
+          "page": 299,
+          "sequence": 1,
+          "chant_id": 16112,
+          "usage": "an",
+          "incipit": "Magnificábitur usque ad términos"
+        },
+        {
+          "page_raw": "300",
+          "page": 300,
+          "sequence": 1,
+          "chant_id": 16115,
+          "usage": "an",
+          "incipit": "Dedit ei Dóminus"
+        },
+        {
+          "page_raw": "302",
+          "page": 302,
+          "sequence": 1,
+          "chant_id": 16116,
+          "usage": "an",
+          "incipit": "Fecit nos Deo"
+        },
+        {
+          "page_raw": "307",
+          "page": 307,
+          "sequence": 1,
+          "chant_id": 15724,
+          "usage": "hy",
+          "incipit": "Aeterne rerum conditor"
+        },
+        {
+          "page_raw": "309",
+          "page": 309,
+          "sequence": 1,
+          "chant_id": 11116,
+          "usage": "an",
+          "incipit": "Ad te de luce vigilo Deus ut"
+        },
+        {
+          "page_raw": "310",
+          "page": 310,
+          "sequence": 1,
+          "chant_id": 11117,
+          "usage": "an",
+          "incipit": "Hymnum dicamus"
+        },
+        {
+          "page_raw": "311",
+          "page": 311,
+          "sequence": 1,
+          "chant_id": 15725,
+          "usage": "an",
+          "incipit": "Filii Sion"
+        },
+        {
+          "page_raw": "313",
+          "page": 313,
+          "sequence": 1,
+          "chant_id": 15726,
+          "usage": "rb",
+          "incipit": "Christe Fili Dei vivi... Qui sedes"
+        },
+        {
+          "page_raw": "345",
+          "page": 345,
+          "sequence": 1,
+          "chant_id": 16979,
+          "usage": "rb",
+          "incipit": "Adorate Dominum in aula"
+        },
+        {
+          "page_raw": "363",
+          "page": 363,
+          "sequence": 1,
+          "chant_id": 17644,
+          "usage": "an",
+          "incipit": "Erat Ioseph et Maria mater Iesu"
+        },
+        {
+          "page_raw": "493",
+          "page": 493,
+          "sequence": 1,
+          "chant_id": 16215,
+          "usage": "an",
+          "incipit": "Sancti Dómini"
+        },
+        {
+          "page_raw": "505",
+          "page": 505,
+          "sequence": 1,
+          "chant_id": 16158,
+          "usage": "an",
+          "incipit": "Benedicta es tu Virgo"
+        },
+        {
+          "page_raw": "505",
+          "page": 505,
+          "sequence": 2,
+          "chant_id": 16136,
+          "usage": "an",
+          "incipit": "Vidi speciosam"
+        },
+        {
+          "page_raw": "506",
+          "page": 506,
+          "sequence": 1,
+          "chant_id": 16159,
+          "usage": "rb",
+          "incipit": "Deus omnípotens praecínxit me"
+        },
+        {
+          "page_raw": "512",
+          "page": 512,
+          "sequence": 1,
+          "chant_id": 16656,
+          "usage": "an",
+          "incipit": "Stephanus vidit caelos apertos"
+        },
+        {
+          "page_raw": "513",
+          "page": 513,
+          "sequence": 1,
+          "chant_id": 16657,
+          "usage": "an",
+          "incipit": "Ecce video caelos apertos"
+        },
+        {
+          "page_raw": "515",
+          "page": 515,
+          "sequence": 1,
+          "chant_id": 16658,
+          "usage": "an",
+          "incipit": "Patefactae sunt"
+        },
+        {
+          "page_raw": "519",
+          "page": 519,
+          "sequence": 1,
+          "chant_id": 16678,
+          "usage": "an",
+          "incipit": "Ioannes apostolus et evangelista"
+        },
+        {
+          "page_raw": "520",
+          "page": 520,
+          "sequence": 1,
+          "chant_id": 16679,
+          "usage": "an",
+          "incipit": "Iste est Ioannes cui Christus"
+        },
+        {
+          "page_raw": "522",
+          "page": 522,
+          "sequence": 1,
+          "chant_id": 16680,
+          "usage": "an",
+          "incipit": "Dixit discipulus ille"
+        },
+        {
+          "page_raw": "523",
+          "page": 523,
+          "sequence": 1,
+          "chant_id": 16681,
+          "usage": "an",
+          "incipit": "Verbum caro factum est"
+        },
+        {
+          "page_raw": "527",
+          "page": 527,
+          "sequence": 1,
+          "chant_id": 16697,
+          "usage": "an",
+          "incipit": "Ambulabunt mecum in albis"
+        },
+        {
+          "page_raw": "529",
+          "page": 529,
+          "sequence": 1,
+          "chant_id": 16698,
+          "usage": "an",
+          "incipit": "Dicunt infantes"
+        },
+        {
+          "page_raw": "529",
+          "page": 529,
+          "sequence": 2,
+          "chant_id": 16699,
+          "usage": "an",
+          "incipit": "Ex ore infantium"
+        },
+        {
+          "page_raw": "530",
+          "page": 530,
+          "sequence": 1,
+          "chant_id": 16700,
+          "usage": "rb",
+          "incipit": "Iusti autem"
+        },
+        {
+          "page_raw": "576",
+          "page": 576,
+          "sequence": 1,
+          "chant_id": 15715,
+          "usage": "an",
+          "incipit": "Regem cui... alleluia"
+        },
+        {
+          "page_raw": "576",
+          "page": 576,
+          "sequence": 2,
+          "chant_id": 15714,
+          "usage": "an",
+          "incipit": "Regem cui"
+        },
+        {
+          "page_raw": "576",
+          "page": 576,
+          "sequence": 3,
+          "chant_id": 15716,
+          "usage": "hy",
+          "incipit": "Spes, Christe, nostrae veniae"
+        },
+        {
+          "page_raw": "579",
+          "page": 579,
+          "sequence": 1,
+          "chant_id": 15717,
+          "usage": "an",
+          "incipit": "Exsultabunt Domino"
+        },
+        {
+          "page_raw": "580",
+          "page": 580,
+          "sequence": 1,
+          "chant_id": 14472,
+          "usage": "an",
+          "incipit": "A porta inferi"
+        },
+        {
+          "page_raw": "582",
+          "page": 582,
+          "sequence": 1,
+          "chant_id": 15718,
+          "usage": "an",
+          "incipit": "Laudabo Deum meum"
+        },
+        {
+          "page_raw": "583",
+          "page": 583,
+          "sequence": 1,
+          "chant_id": 15719,
+          "usage": "an",
+          "incipit": "Omnis spiritus"
+        },
+        {
+          "page_raw": "584",
+          "page": 584,
+          "sequence": 1,
+          "chant_id": 15722,
+          "usage": "an",
+          "incipit": "Ego sum resurrectio"
+        },
+        {
+          "page_raw": "584",
+          "page": 584,
+          "sequence": 2,
+          "chant_id": 15721,
+          "usage": "rb",
+          "incipit": "Exaltabo te... alleluia"
+        },
+        {
+          "page_raw": "584",
+          "page": 584,
+          "sequence": 3,
+          "chant_id": 15720,
+          "usage": "rb",
+          "incipit": "Exaltabo te"
+        },
+        {
+          "page_raw": "585",
+          "page": 585,
+          "sequence": 1,
+          "chant_id": 15723,
+          "usage": "an",
+          "incipit": "Surrexit Christus et illuxit"
+        },
+        {
+          "page_raw": "587",
+          "page": 587,
+          "sequence": 1,
+          "chant_id": 18099,
+          "usage": "or",
+          "incipit": "Domine labia mea aperies"
+        },
+        {
+          "page_raw": "638",
+          "page": 638,
+          "sequence": 1,
+          "chant_id": 4321,
+          "usage": "or",
+          "incipit": "Pater noster (ferialis)"
+        },
+        {
+          "page_raw": "642",
+          "page": 642,
+          "sequence": 1,
+          "chant_id": 16973,
+          "usage": "or",
+          "incipit": "Ite in pace, alleluia (Ad Laudes)"
+        },
+        {
+          "page_raw": "644",
+          "page": 644,
+          "sequence": 1,
+          "chant_id": 16655,
+          "usage": "or",
+          "incipit": "Benedicamus Domino (In Festis et infra octavam Natitivatis Domini)"
+        }
+      ]
+    },
+    "6": {
+      "book": "ar2",
+      "title": "Sources - 2009 - Solesmes - Antiphonale Romanum II",
+      "url": "https://gregobase.selapa.net/source.php?id=6",
+      "entries": [
+        {
+          "page_raw": "",
+          "page": null,
+          "sequence": 1,
+          "chant_id": 19546,
+          "usage": "an",
+          "incipit": "Homo iste"
+        },
+        {
+          "page_raw": "3",
+          "page": 3,
+          "sequence": 1,
+          "chant_id": 4390,
+          "usage": "an",
+          "incipit": "Annuntiate populis"
+        },
+        {
+          "page_raw": "4",
+          "page": 4,
+          "sequence": 1,
+          "chant_id": 4396,
+          "usage": "an",
+          "incipit": "Ecce Dominus veniet"
+        },
+        {
+          "page_raw": "5",
+          "page": 5,
+          "sequence": 1,
+          "chant_id": 4374,
+          "usage": "an",
+          "incipit": "Veniet Dominus in potestate"
+        },
+        {
+          "page_raw": "6",
+          "page": 6,
+          "sequence": 1,
+          "chant_id": 4370,
+          "usage": "an",
+          "incipit": "Ecce nomen Domini venit"
+        },
+        {
+          "page_raw": "7",
+          "page": 7,
+          "sequence": 1,
+          "chant_id": 4146,
+          "usage": "hy",
+          "incipit": "Conditor alme siderum"
+        },
+        {
+          "page_raw": "8",
+          "page": 8,
+          "sequence": 1,
+          "chant_id": 4379,
+          "usage": "an",
+          "incipit": "Iucundare"
+        },
+        {
+          "page_raw": "8",
+          "page": 8,
+          "sequence": 2,
+          "chant_id": 7635,
+          "usage": "an",
+          "incipit": "Rex noster"
+        },
+        {
+          "page_raw": "9",
+          "page": 9,
+          "sequence": 1,
+          "chant_id": 7636,
+          "usage": "an",
+          "incipit": "Ecce venio cito"
+        },
+        {
+          "page_raw": "10",
+          "page": 10,
+          "sequence": 1,
+          "chant_id": 4145,
+          "usage": "ca",
+          "incipit": "Salus et gloria"
+        },
+        {
+          "page_raw": "11",
+          "page": 11,
+          "sequence": 1,
+          "chant_id": 4422,
+          "usage": "rb",
+          "incipit": "Ostende nobis Domine"
+        },
+        {
+          "page_raw": "12",
+          "page": 12,
+          "sequence": 1,
+          "chant_id": 4342,
+          "usage": "an",
+          "incipit": "Ne timeas Maria"
+        },
+        {
+          "page_raw": "12",
+          "page": 12,
+          "sequence": 2,
+          "chant_id": 3349,
+          "usage": "an",
+          "incipit": "Spiritus Sanctus in te"
+        },
+        {
+          "page_raw": "13",
+          "page": 13,
+          "sequence": 1,
+          "chant_id": 4349,
+          "usage": "an",
+          "incipit": "Beata es Maria"
+        },
+        {
+          "page_raw": "14",
+          "page": 14,
+          "sequence": 1,
+          "chant_id": 8229,
+          "usage": "an",
+          "incipit": "Gaude et laetare nova Sion"
+        },
+        {
+          "page_raw": "15",
+          "page": 15,
+          "sequence": 1,
+          "chant_id": 8289,
+          "usage": "an",
+          "incipit": "Confortate manus dissolutas"
+        },
+        {
+          "page_raw": "16",
+          "page": 16,
+          "sequence": 1,
+          "chant_id": 4393,
+          "usage": "an",
+          "incipit": "Lex per Moysen"
+        },
+        {
+          "page_raw": "17",
+          "page": 17,
+          "sequence": 1,
+          "chant_id": 8290,
+          "usage": "an",
+          "incipit": "Veni Domine visitare nos"
+        },
+        {
+          "page_raw": "18",
+          "page": 18,
+          "sequence": 1,
+          "chant_id": 4417,
+          "usage": "an",
+          "incipit": "Ecce apparebit"
+        },
+        {
+          "page_raw": "18",
+          "page": 18,
+          "sequence": 2,
+          "chant_id": 4428,
+          "usage": "an",
+          "incipit": "Ecce in nubibus"
+        },
+        {
+          "page_raw": "20",
+          "page": 20,
+          "sequence": 1,
+          "chant_id": 4411,
+          "usage": "an",
+          "incipit": "Dominus legifer noster"
+        },
+        {
+          "page_raw": "20",
+          "page": 20,
+          "sequence": 2,
+          "chant_id": 8291,
+          "usage": "ca",
+          "incipit": "Salus et gloria"
+        },
+        {
+          "page_raw": "22",
+          "page": 22,
+          "sequence": 1,
+          "chant_id": 7645,
+          "usage": "an",
+          "incipit": "Omnis vallis"
+        },
+        {
+          "page_raw": "22",
+          "page": 22,
+          "sequence": 2,
+          "chant_id": 4430,
+          "usage": "an",
+          "incipit": "Veniet fortior"
+        },
+        {
+          "page_raw": "24",
+          "page": 24,
+          "sequence": 1,
+          "chant_id": 4369,
+          "usage": "an",
+          "incipit": "Ierusalem gaude"
+        },
+        {
+          "page_raw": "25",
+          "page": 25,
+          "sequence": 1,
+          "chant_id": 4388,
+          "usage": "an",
+          "incipit": "Exspectetur sicut pluvia"
+        },
+        {
+          "page_raw": "26",
+          "page": 26,
+          "sequence": 1,
+          "chant_id": 4404,
+          "usage": "an",
+          "incipit": "Emitte Agnum Domine"
+        },
+        {
+          "page_raw": "27",
+          "page": 27,
+          "sequence": 1,
+          "chant_id": 4382,
+          "usage": "an",
+          "incipit": "Ante me non est"
+        },
+        {
+          "page_raw": "28",
+          "page": 28,
+          "sequence": 1,
+          "chant_id": 4420,
+          "usage": "an",
+          "incipit": "Ecce veniet Dominus ut sedeat"
+        },
+        {
+          "page_raw": "29",
+          "page": 29,
+          "sequence": 1,
+          "chant_id": 4365,
+          "usage": "an",
+          "incipit": "Erumpant montes"
+        },
+        {
+          "page_raw": "30",
+          "page": 30,
+          "sequence": 1,
+          "chant_id": 4344,
+          "usage": "an",
+          "incipit": "Iuste et pie"
+        },
+        {
+          "page_raw": "30",
+          "page": 30,
+          "sequence": 2,
+          "chant_id": 7527,
+          "usage": "ca",
+          "incipit": "Salus et gloria"
+        },
+        {
+          "page_raw": "32",
+          "page": 32,
+          "sequence": 1,
+          "chant_id": 7646,
+          "usage": null,
+          "incipit": null
+        },
+        {
+          "page_raw": "32",
+          "page": 32,
+          "sequence": 2,
+          "chant_id": 4413,
+          "usage": "an",
+          "incipit": "Ioannes autem"
+        },
+        {
+          "page_raw": "33",
+          "page": 33,
+          "sequence": 1,
+          "chant_id": 7647,
+          "usage": "an",
+          "incipit": "Gaudete in Domino"
+        },
+        {
+          "page_raw": "34",
+          "page": 34,
+          "sequence": 1,
+          "chant_id": 4356,
+          "usage": "an",
+          "incipit": "Ecce veniet desideratus"
+        },
+        {
+          "page_raw": "35",
+          "page": 35,
+          "sequence": 1,
+          "chant_id": 4348,
+          "usage": "an",
+          "incipit": "Veni Domine et noli (Ant.)"
+        },
+        {
+          "page_raw": "36",
+          "page": 36,
+          "sequence": 1,
+          "chant_id": 4352,
+          "usage": "an",
+          "incipit": "Ecce iam venit"
+        },
+        {
+          "page_raw": "37",
+          "page": 37,
+          "sequence": 1,
+          "chant_id": 4422,
+          "usage": "rb",
+          "incipit": "Ostende nobis Domine"
+        },
+        {
+          "page_raw": "38",
+          "page": 38,
+          "sequence": 1,
+          "chant_id": 4343,
+          "usage": "an",
+          "incipit": "Intuemini"
+        },
+        {
+          "page_raw": "38",
+          "page": 38,
+          "sequence": 2,
+          "chant_id": 4242,
+          "usage": "hy",
+          "incipit": "Verbum salutis omnium"
+        },
+        {
+          "page_raw": "39",
+          "page": 39,
+          "sequence": 1,
+          "chant_id": 4371,
+          "usage": "an",
+          "incipit": "Erunt prava"
+        },
+        {
+          "page_raw": "40",
+          "page": 40,
+          "sequence": 1,
+          "chant_id": 7644,
+          "usage": "an",
+          "incipit": "Multiplicabitur"
+        },
+        {
+          "page_raw": "40",
+          "page": 40,
+          "sequence": 2,
+          "chant_id": 4145,
+          "usage": "ca",
+          "incipit": "Salus et gloria"
+        },
+        {
+          "page_raw": "42",
+          "page": 42,
+          "sequence": 1,
+          "chant_id": 4422,
+          "usage": "rb",
+          "incipit": "Ostende nobis Domine"
+        },
+        {
+          "page_raw": "43",
+          "page": 43,
+          "sequence": 1,
+          "chant_id": 4459,
+          "usage": "an",
+          "incipit": "O Adonai"
+        },
+        {
+          "page_raw": "43",
+          "page": 43,
+          "sequence": 2,
+          "chant_id": 4463,
+          "usage": "an",
+          "incipit": "O Sapientia"
+        },
+        {
+          "page_raw": "44",
+          "page": 44,
+          "sequence": 1,
+          "chant_id": 4461,
+          "usage": "an",
+          "incipit": "O Clavis David"
+        },
+        {
+          "page_raw": "44",
+          "page": 44,
+          "sequence": 2,
+          "chant_id": 4464,
+          "usage": "an",
+          "incipit": "O Radix Iesse"
+        },
+        {
+          "page_raw": "45",
+          "page": 45,
+          "sequence": 1,
+          "chant_id": 4462,
+          "usage": "an",
+          "incipit": "O Emmanuel"
+        },
+        {
+          "page_raw": "45",
+          "page": 45,
+          "sequence": 2,
+          "chant_id": 4465,
+          "usage": "an",
+          "incipit": "O Oriens"
+        },
+        {
+          "page_raw": "45",
+          "page": 45,
+          "sequence": 3,
+          "chant_id": 4470,
+          "usage": "an",
+          "incipit": "O Rex gentium"
+        },
+        {
+          "page_raw": "49",
+          "page": 49,
+          "sequence": 1,
+          "chant_id": 9179,
+          "usage": "an",
+          "incipit": "Qui emittit"
+        },
+        {
+          "page_raw": "49",
+          "page": 49,
+          "sequence": 2,
+          "chant_id": 9178,
+          "usage": "an",
+          "incipit": "Rex pacificus"
+        },
+        {
+          "page_raw": "49",
+          "page": 49,
+          "sequence": 3,
+          "chant_id": 16233,
+          "usage": "an",
+          "incipit": "Rex pacificus"
+        },
+        {
+          "page_raw": "50",
+          "page": 50,
+          "sequence": 1,
+          "chant_id": 16234,
+          "usage": "an",
+          "incipit": "Verbum supernum"
+        },
+        {
+          "page_raw": "50",
+          "page": 50,
+          "sequence": 2,
+          "chant_id": 4486,
+          "usage": "an",
+          "incipit": "Verbum supernum a Patre"
+        },
+        {
+          "page_raw": "51",
+          "page": 51,
+          "sequence": 1,
+          "chant_id": 9183,
+          "usage": "rb",
+          "incipit": "Hodie scietis"
+        },
+        {
+          "page_raw": "52",
+          "page": 52,
+          "sequence": 1,
+          "chant_id": 9184,
+          "usage": "an",
+          "incipit": "Dum ortus"
+        },
+        {
+          "page_raw": "53",
+          "page": 53,
+          "sequence": 1,
+          "chant_id": 10047,
+          "usage": "an",
+          "incipit": "Tecum principium"
+        },
+        {
+          "page_raw": "54",
+          "page": 54,
+          "sequence": 1,
+          "chant_id": 10048,
+          "usage": "an",
+          "incipit": "Apud Dominum misericordia"
+        },
+        {
+          "page_raw": "54",
+          "page": 54,
+          "sequence": 2,
+          "chant_id": 10049,
+          "usage": "an",
+          "incipit": "In principio et ante"
+        },
+        {
+          "page_raw": "56",
+          "page": 56,
+          "sequence": 1,
+          "chant_id": 16395,
+          "usage": "an",
+          "incipit": "Hodie Christus natus est"
+        },
+        {
+          "page_raw": "56",
+          "page": 56,
+          "sequence": 2,
+          "chant_id": 16674,
+          "usage": "rb",
+          "incipit": "Verbum caro factum est ... allel."
+        },
+        {
+          "page_raw": "58",
+          "page": 58,
+          "sequence": 1,
+          "chant_id": 16707,
+          "usage": "an",
+          "incipit": "Iacob autem genuit Ioseph"
+        },
+        {
+          "page_raw": "59",
+          "page": 59,
+          "sequence": 1,
+          "chant_id": 16708,
+          "usage": "an",
+          "incipit": "Ioseph, fili David"
+        },
+        {
+          "page_raw": "61",
+          "page": 61,
+          "sequence": 1,
+          "chant_id": 16709,
+          "usage": "rb",
+          "incipit": "Verbum caro factum ... Et habitavit"
+        },
+        {
+          "page_raw": "63",
+          "page": 63,
+          "sequence": 1,
+          "chant_id": 4253,
+          "usage": "hy",
+          "incipit": "O lux beata Caelitum"
+        },
+        {
+          "page_raw": "64",
+          "page": 64,
+          "sequence": 1,
+          "chant_id": 16719,
+          "usage": "an",
+          "incipit": "Post tiduum invenerumt"
+        },
+        {
+          "page_raw": "65",
+          "page": 65,
+          "sequence": 1,
+          "chant_id": 16720,
+          "usage": "an",
+          "incipit": "Descendit Iesus cum eis"
+        },
+        {
+          "page_raw": "67",
+          "page": 67,
+          "sequence": 1,
+          "chant_id": 8244,
+          "usage": "rb",
+          "incipit": "Debuit per omnia"
+        },
+        {
+          "page_raw": "67",
+          "page": 67,
+          "sequence": 2,
+          "chant_id": 4252,
+          "usage": "an",
+          "incipit": "Fili quid fecisti (Ant.)"
+        },
+        {
+          "page_raw": "69",
+          "page": 69,
+          "sequence": 1,
+          "chant_id": 16662,
+          "usage": "rb",
+          "incipit": "Verbum caro factum est"
+        },
+        {
+          "page_raw": "75",
+          "page": 75,
+          "sequence": 1,
+          "chant_id": 16722,
+          "usage": "an",
+          "incipit": "O admirabile commercium"
+        },
+        {
+          "page_raw": "75",
+          "page": 75,
+          "sequence": 2,
+          "chant_id": 16725,
+          "usage": "an",
+          "incipit": "Quando natus es"
+        },
+        {
+          "page_raw": "76",
+          "page": 76,
+          "sequence": 1,
+          "chant_id": 16727,
+          "usage": "an",
+          "incipit": "Rubum quem víderat"
+        },
+        {
+          "page_raw": "77",
+          "page": 77,
+          "sequence": 1,
+          "chant_id": 16728,
+          "usage": "an",
+          "incipit": "Propter nimiam caritatem suam"
+        },
+        {
+          "page_raw": "78",
+          "page": 78,
+          "sequence": 1,
+          "chant_id": 16741,
+          "usage": "an",
+          "incipit": "Magnum haereditatis mysterium"
+        },
+        {
+          "page_raw": "84",
+          "page": 84,
+          "sequence": 1,
+          "chant_id": 7648,
+          "usage": "an",
+          "incipit": "Beatus venter"
+        },
+        {
+          "page_raw": "97",
+          "page": 97,
+          "sequence": 1,
+          "chant_id": 16754,
+          "usage": "an",
+          "incipit": "Ante luciferum genitus"
+        },
+        {
+          "page_raw": "98",
+          "page": 98,
+          "sequence": 1,
+          "chant_id": 16755,
+          "usage": "an",
+          "incipit": "Stella nobis"
+        },
+        {
+          "page_raw": "99",
+          "page": 99,
+          "sequence": 1,
+          "chant_id": 16756,
+          "usage": "an",
+          "incipit": "Stella ista sicut flamma"
+        },
+        {
+          "page_raw": "100",
+          "page": 100,
+          "sequence": 1,
+          "chant_id": 16757,
+          "usage": "an",
+          "incipit": "Magi videntes stellam"
+        },
+        {
+          "page_raw": "102",
+          "page": 102,
+          "sequence": 1,
+          "chant_id": 7420,
+          "usage": "an",
+          "incipit": "Magnificatus est"
+        },
+        {
+          "page_raw": "103",
+          "page": 103,
+          "sequence": 1,
+          "chant_id": 7421,
+          "usage": "an",
+          "incipit": "Exortum est (Epiphany)"
+        },
+        {
+          "page_raw": "104",
+          "page": 104,
+          "sequence": 1,
+          "chant_id": 7422,
+          "usage": "an",
+          "incipit": "Omnes gentes quascumque"
+        },
+        {
+          "page_raw": "105",
+          "page": 105,
+          "sequence": 1,
+          "chant_id": 7649,
+          "usage": "rb",
+          "incipit": "Benedicentur in ipso"
+        },
+        {
+          "page_raw": "105",
+          "page": 105,
+          "sequence": 2,
+          "chant_id": 7423,
+          "usage": "an",
+          "incipit": "Tribus miraculis"
+        },
+        {
+          "page_raw": "110",
+          "page": 110,
+          "sequence": 1,
+          "chant_id": 16795,
+          "usage": "an",
+          "incipit": "In columbae specie"
+        },
+        {
+          "page_raw": "111",
+          "page": 111,
+          "sequence": 1,
+          "chant_id": 16796,
+          "usage": "rb",
+          "incipit": "Domine Deus audi clamorem"
+        },
+        {
+          "page_raw": "113",
+          "page": 113,
+          "sequence": 1,
+          "chant_id": 7469,
+          "usage": "hy",
+          "incipit": "Implente munus"
+        },
+        {
+          "page_raw": "114",
+          "page": 114,
+          "sequence": 1,
+          "chant_id": 7467,
+          "usage": "an",
+          "incipit": "Caput draconis"
+        },
+        {
+          "page_raw": "114",
+          "page": 114,
+          "sequence": 2,
+          "chant_id": 7468,
+          "usage": "an",
+          "incipit": "Magnum mysterium"
+        },
+        {
+          "page_raw": "116",
+          "page": 116,
+          "sequence": 1,
+          "chant_id": 7466,
+          "usage": "an",
+          "incipit": "Peccati aculeus"
+        },
+        {
+          "page_raw": "117",
+          "page": 117,
+          "sequence": 1,
+          "chant_id": 8251,
+          "usage": "rb",
+          "incipit": "Hic est qui venit"
+        },
+        {
+          "page_raw": "118",
+          "page": 118,
+          "sequence": 1,
+          "chant_id": 4265,
+          "usage": "an",
+          "incipit": "Praecursor Ioannes"
+        },
+        {
+          "page_raw": "125",
+          "page": 125,
+          "sequence": 1,
+          "chant_id": 4474,
+          "usage": "rb",
+          "incipit": "Attende Domine"
+        },
+        {
+          "page_raw": "126",
+          "page": 126,
+          "sequence": 1,
+          "chant_id": 4475,
+          "usage": "hy",
+          "incipit": "Audi benigne Conditor"
+        },
+        {
+          "page_raw": "127",
+          "page": 127,
+          "sequence": 1,
+          "chant_id": 4477,
+          "usage": "an",
+          "incipit": "Dominum Deum"
+        },
+        {
+          "page_raw": "128",
+          "page": 128,
+          "sequence": 1,
+          "chant_id": 4479,
+          "usage": "an",
+          "incipit": "Ecce nunc tempus"
+        },
+        {
+          "page_raw": "129",
+          "page": 129,
+          "sequence": 1,
+          "chant_id": 4478,
+          "usage": "an",
+          "incipit": "Ecce ascendimus... et Filius"
+        },
+        {
+          "page_raw": "131",
+          "page": 131,
+          "sequence": 1,
+          "chant_id": 4480,
+          "usage": "an",
+          "incipit": "Evigila super nos"
+        },
+        {
+          "page_raw": "134",
+          "page": 134,
+          "sequence": 1,
+          "chant_id": 7666,
+          "usage": "an",
+          "incipit": "Dum transfiguraretur"
+        },
+        {
+          "page_raw": "135",
+          "page": 135,
+          "sequence": 1,
+          "chant_id": 7678,
+          "usage": "an",
+          "incipit": "Nubes lucida"
+        },
+        {
+          "page_raw": "136",
+          "page": 136,
+          "sequence": 1,
+          "chant_id": 7800,
+          "usage": "an",
+          "incipit": "Virgam virtutis ... in splendoribus"
+        },
+        {
+          "page_raw": "137",
+          "page": 137,
+          "sequence": 1,
+          "chant_id": 7801,
+          "usage": "an",
+          "incipit": "Deus unus est"
+        },
+        {
+          "page_raw": "139",
+          "page": 139,
+          "sequence": 1,
+          "chant_id": 7802,
+          "usage": "an",
+          "incipit": "Nemini dixeritis"
+        },
+        {
+          "page_raw": "139",
+          "page": 139,
+          "sequence": 2,
+          "chant_id": 4473,
+          "usage": "an",
+          "incipit": "Proprio Filio"
+        },
+        {
+          "page_raw": "143",
+          "page": 143,
+          "sequence": 1,
+          "chant_id": 4483,
+          "usage": "an",
+          "incipit": "Nemo tollit a me"
+        },
+        {
+          "page_raw": "145",
+          "page": 145,
+          "sequence": 1,
+          "chant_id": 7679,
+          "usage": "an",
+          "incipit": "Domine Rex omnipotens"
+        },
+        {
+          "page_raw": "147",
+          "page": 147,
+          "sequence": 1,
+          "chant_id": 4485,
+          "usage": "an",
+          "incipit": "Vere languores"
+        },
+        {
+          "page_raw": "147",
+          "page": 147,
+          "sequence": 2,
+          "chant_id": 18434,
+          "usage": "an",
+          "incipit": "Vere languores"
+        },
+        {
+          "page_raw": "148",
+          "page": 148,
+          "sequence": 1,
+          "chant_id": 7681,
+          "usage": "an",
+          "incipit": "Mulier"
+        },
+        {
+          "page_raw": "149",
+          "page": 149,
+          "sequence": 1,
+          "chant_id": 8266,
+          "usage": "an",
+          "incipit": "Peccata mea"
+        },
+        {
+          "page_raw": "154",
+          "page": 154,
+          "sequence": 1,
+          "chant_id": 7811,
+          "usage": "an",
+          "incipit": "De torrente"
+        },
+        {
+          "page_raw": "155",
+          "page": 155,
+          "sequence": 1,
+          "chant_id": 7812,
+          "usage": "an",
+          "incipit": "Iucundus homo"
+        },
+        {
+          "page_raw": "156",
+          "page": 156,
+          "sequence": 1,
+          "chant_id": 4494,
+          "usage": "an",
+          "incipit": "Christus passus"
+        },
+        {
+          "page_raw": "158",
+          "page": 158,
+          "sequence": 1,
+          "chant_id": 8044,
+          "usage": "an",
+          "incipit": "Dedit pater"
+        },
+        {
+          "page_raw": "158",
+          "page": 158,
+          "sequence": 2,
+          "chant_id": 14136,
+          "usage": "an",
+          "incipit": "Non enim misit Deus"
+        },
+        {
+          "page_raw": "164",
+          "page": 164,
+          "sequence": 1,
+          "chant_id": 4481,
+          "usage": "an",
+          "incipit": "Ego qui loquor"
+        },
+        {
+          "page_raw": "164",
+          "page": 164,
+          "sequence": 2,
+          "chant_id": 3045,
+          "usage": "an",
+          "incipit": "Sicut exaltatus est"
+        },
+        {
+          "page_raw": "165",
+          "page": 165,
+          "sequence": 1,
+          "chant_id": 4496,
+          "usage": "an",
+          "incipit": "Vulneratus est"
+        },
+        {
+          "page_raw": "167",
+          "page": 167,
+          "sequence": 1,
+          "chant_id": 4476,
+          "usage": "an",
+          "incipit": "Domine si hic fuisses"
+        },
+        {
+          "page_raw": "167",
+          "page": 167,
+          "sequence": 2,
+          "chant_id": 7278,
+          "usage": "an",
+          "incipit": "Ego si exaltatus"
+        },
+        {
+          "page_raw": "169",
+          "page": 169,
+          "sequence": 1,
+          "chant_id": 17733,
+          "usage": "an",
+          "incipit": "Tanto tempore vobiscum eram"
+        },
+        {
+          "page_raw": "171",
+          "page": 171,
+          "sequence": 1,
+          "chant_id": 17735,
+          "usage": "an",
+          "incipit": "Christus factus est pro nobis"
+        },
+        {
+          "page_raw": "175",
+          "page": 175,
+          "sequence": 1,
+          "chant_id": 14137,
+          "usage": "an",
+          "incipit": "Appropinquabat autem"
+        },
+        {
+          "page_raw": "176",
+          "page": 176,
+          "sequence": 1,
+          "chant_id": 7820,
+          "usage": "an",
+          "incipit": "Consilium fecerunt"
+        },
+        {
+          "page_raw": "177",
+          "page": 177,
+          "sequence": 1,
+          "chant_id": 7821,
+          "usage": "an",
+          "incipit": "Christus peccata"
+        },
+        {
+          "page_raw": "178",
+          "page": 178,
+          "sequence": 1,
+          "chant_id": 7822,
+          "usage": "rb",
+          "incipit": "Adoramus te Christe (Simplex)"
+        },
+        {
+          "page_raw": "179",
+          "page": 179,
+          "sequence": 1,
+          "chant_id": 7823,
+          "usage": "an",
+          "incipit": "Scriptum est enim Percutiam"
+        },
+        {
+          "page_raw": "181",
+          "page": 181,
+          "sequence": 1,
+          "chant_id": 17778,
+          "usage": "hy",
+          "incipit": "O memoriale"
+        },
+        {
+          "page_raw": "182",
+          "page": 182,
+          "sequence": 1,
+          "chant_id": 17779,
+          "usage": "an",
+          "incipit": "Fecit nos Deo et Patri"
+        },
+        {
+          "page_raw": "185",
+          "page": 185,
+          "sequence": 1,
+          "chant_id": 17780,
+          "usage": "gr",
+          "incipit": "Christus factus est... ad mortem."
+        },
+        {
+          "page_raw": "190",
+          "page": 190,
+          "sequence": 1,
+          "chant_id": 17787,
+          "usage": "gr",
+          "incipit": "Christus factus est... autem crucis."
+        },
+        {
+          "page_raw": "194",
+          "page": 194,
+          "sequence": 1,
+          "chant_id": 17867,
+          "usage": "an",
+          "incipit": "Sicut fuit Ionas"
+        },
+        {
+          "page_raw": "196",
+          "page": 196,
+          "sequence": 1,
+          "chant_id": 17868,
+          "usage": "an",
+          "incipit": "Solvite templum hoc"
+        },
+        {
+          "page_raw": "196",
+          "page": 196,
+          "sequence": 2,
+          "chant_id": 18436,
+          "usage": "an",
+          "incipit": "Solvite templum hoc"
+        },
+        {
+          "page_raw": "197",
+          "page": 197,
+          "sequence": 1,
+          "chant_id": 17859,
+          "usage": "gr",
+          "incipit": "Christus factus est... omne nomen."
+        },
+        {
+          "page_raw": "199",
+          "page": 199,
+          "sequence": 1,
+          "chant_id": 4502,
+          "usage": "hy",
+          "incipit": "Ad cenam"
+        },
+        {
+          "page_raw": "201",
+          "page": 201,
+          "sequence": 1,
+          "chant_id": 7280,
+          "usage": "an",
+          "incipit": "Venerunt ad monumentum"
+        },
+        {
+          "page_raw": "201",
+          "page": 201,
+          "sequence": 2,
+          "chant_id": 7834,
+          "usage": "an",
+          "incipit": "Venite et videte"
+        },
+        {
+          "page_raw": "202",
+          "page": 202,
+          "sequence": 1,
+          "chant_id": 7279,
+          "usage": "an",
+          "incipit": "Ite nuntiate"
+        },
+        {
+          "page_raw": "203",
+          "page": 203,
+          "sequence": 1,
+          "chant_id": 7277,
+          "usage": "ca",
+          "incipit": "Salus et gloria - mode IV"
+        },
+        {
+          "page_raw": "205",
+          "page": 205,
+          "sequence": 1,
+          "chant_id": 14138,
+          "usage": "an",
+          "incipit": "Cum esset sero"
+        },
+        {
+          "page_raw": "208",
+          "page": 208,
+          "sequence": 1,
+          "chant_id": 17910,
+          "usage": "an",
+          "incipit": "Post dies octo"
+        },
+        {
+          "page_raw": "210",
+          "page": 210,
+          "sequence": 1,
+          "chant_id": 14139,
+          "usage": "an",
+          "incipit": "Quia vidisti me"
+        },
+        {
+          "page_raw": "214",
+          "page": 214,
+          "sequence": 1,
+          "chant_id": 3046,
+          "usage": "an",
+          "incipit": "Mane nobiscum"
+        },
+        {
+          "page_raw": "214",
+          "page": 214,
+          "sequence": 2,
+          "chant_id": 7837,
+          "usage": "rb",
+          "incipit": "Surrexit Dominus vere (Resp. Br.)"
+        },
+        {
+          "page_raw": "215",
+          "page": 215,
+          "sequence": 1,
+          "chant_id": 4526,
+          "usage": "an",
+          "incipit": "Purgationem peccatorum"
+        },
+        {
+          "page_raw": "216",
+          "page": 216,
+          "sequence": 1,
+          "chant_id": 4527,
+          "usage": "an",
+          "incipit": "Redemptionem misit ... alleluia"
+        },
+        {
+          "page_raw": "217",
+          "page": 217,
+          "sequence": 1,
+          "chant_id": 4503,
+          "usage": "ca",
+          "incipit": "Salus et gloria"
+        },
+        {
+          "page_raw": "220",
+          "page": 220,
+          "sequence": 1,
+          "chant_id": 7838,
+          "usage": "an",
+          "incipit": "Nonne cor nostrum"
+        },
+        {
+          "page_raw": "220",
+          "page": 220,
+          "sequence": 2,
+          "chant_id": 14140,
+          "usage": "an",
+          "incipit": "Obtulerunt discipuli"
+        },
+        {
+          "page_raw": "223",
+          "page": 223,
+          "sequence": 1,
+          "chant_id": 19661,
+          "usage": "an",
+          "incipit": "Nonne sic oportuit"
+        },
+        {
+          "page_raw": "223",
+          "page": 223,
+          "sequence": 2,
+          "chant_id": 4528,
+          "usage": "an",
+          "incipit": "Redemisti nos Deo"
+        },
+        {
+          "page_raw": "226",
+          "page": 226,
+          "sequence": 1,
+          "chant_id": 7852,
+          "usage": "an",
+          "incipit": "Exortum est ... alleluia"
+        },
+        {
+          "page_raw": "226",
+          "page": 226,
+          "sequence": 2,
+          "chant_id": 4529,
+          "usage": "an",
+          "incipit": "Exortum est in tenebris"
+        },
+        {
+          "page_raw": "227",
+          "page": 227,
+          "sequence": 1,
+          "chant_id": 7853,
+          "usage": "an",
+          "incipit": "Benedictio et claritas"
+        },
+        {
+          "page_raw": "228",
+          "page": 228,
+          "sequence": 1,
+          "chant_id": 4503,
+          "usage": "ca",
+          "incipit": "Salus et gloria"
+        },
+        {
+          "page_raw": "232",
+          "page": 232,
+          "sequence": 1,
+          "chant_id": 4532,
+          "usage": "an",
+          "incipit": "Elevatio manuum mearum"
+        },
+        {
+          "page_raw": "233",
+          "page": 233,
+          "sequence": 1,
+          "chant_id": 4531,
+          "usage": "an",
+          "incipit": "Educ de custodia"
+        },
+        {
+          "page_raw": "236",
+          "page": 236,
+          "sequence": 1,
+          "chant_id": 4505,
+          "usage": "an",
+          "incipit": "Israel potestas eius"
+        },
+        {
+          "page_raw": "236",
+          "page": 236,
+          "sequence": 2,
+          "chant_id": 4504,
+          "usage": "an",
+          "incipit": "Sedes tua"
+        },
+        {
+          "page_raw": "236",
+          "page": 236,
+          "sequence": 3,
+          "chant_id": 4522,
+          "usage": "an",
+          "incipit": "Sedes tua Deus"
+        },
+        {
+          "page_raw": "237",
+          "page": 237,
+          "sequence": 1,
+          "chant_id": 4506,
+          "usage": "an",
+          "incipit": "Alleluia audivi"
+        },
+        {
+          "page_raw": "238",
+          "page": 238,
+          "sequence": 1,
+          "chant_id": 4145,
+          "usage": "ca",
+          "incipit": "Salus et gloria"
+        },
+        {
+          "page_raw": "238",
+          "page": 238,
+          "sequence": 2,
+          "chant_id": 4503,
+          "usage": "ca",
+          "incipit": "Salus et gloria"
+        },
+        {
+          "page_raw": "239",
+          "page": 239,
+          "sequence": 1,
+          "chant_id": 4507,
+          "usage": "an",
+          "incipit": "Domine ostende"
+        },
+        {
+          "page_raw": "242",
+          "page": 242,
+          "sequence": 1,
+          "chant_id": 4534,
+          "usage": "an",
+          "incipit": "Crucifixus surrexit"
+        },
+        {
+          "page_raw": "242",
+          "page": 242,
+          "sequence": 2,
+          "chant_id": 4533,
+          "usage": "an",
+          "incipit": "Ego sum via"
+        },
+        {
+          "page_raw": "243",
+          "page": 243,
+          "sequence": 1,
+          "chant_id": 4535,
+          "usage": "an",
+          "incipit": "Oportebat pati Christum"
+        },
+        {
+          "page_raw": "246",
+          "page": 246,
+          "sequence": 1,
+          "chant_id": 7845,
+          "usage": "an",
+          "incipit": "Nomini tuo"
+        },
+        {
+          "page_raw": "246",
+          "page": 246,
+          "sequence": 2,
+          "chant_id": 7844,
+          "usage": "an",
+          "incipit": "Sedebit Dominus"
+        },
+        {
+          "page_raw": "248",
+          "page": 248,
+          "sequence": 1,
+          "chant_id": 4503,
+          "usage": "ca",
+          "incipit": "Salus et gloria"
+        },
+        {
+          "page_raw": "250",
+          "page": 250,
+          "sequence": 1,
+          "chant_id": 4537,
+          "usage": "an",
+          "incipit": "Adhuc modicum"
+        },
+        {
+          "page_raw": "272",
+          "page": 272,
+          "sequence": 1,
+          "chant_id": 4503,
+          "usage": "ca",
+          "incipit": "Salus et gloria"
+        },
+        {
+          "page_raw": "273",
+          "page": 273,
+          "sequence": 1,
+          "chant_id": 7854,
+          "usage": "rb",
+          "incipit": "Spiritus Paraclitus"
+        },
+        {
+          "page_raw": "276",
+          "page": 276,
+          "sequence": 1,
+          "chant_id": 17794,
+          "usage": "an",
+          "incipit": "Dum complerentur"
+        },
+        {
+          "page_raw": "277",
+          "page": 277,
+          "sequence": 1,
+          "chant_id": 17795,
+          "usage": "an",
+          "incipit": "Apparuerunt apostolis"
+        },
+        {
+          "page_raw": "278",
+          "page": 278,
+          "sequence": 1,
+          "chant_id": 17796,
+          "usage": "rb",
+          "incipit": "Spiritus Domini replevit"
+        },
+        {
+          "page_raw": "279",
+          "page": 279,
+          "sequence": 1,
+          "chant_id": 18666,
+          "usage": "an",
+          "incipit": "Veni Sancte Spiritus"
+        },
+        {
+          "page_raw": "282",
+          "page": 282,
+          "sequence": 1,
+          "chant_id": 7284,
+          "usage": "an",
+          "incipit": "Spiritus Domini"
+        },
+        {
+          "page_raw": "283",
+          "page": 283,
+          "sequence": 1,
+          "chant_id": 7285,
+          "usage": "an",
+          "incipit": "Confirma hoc Deus"
+        },
+        {
+          "page_raw": "284",
+          "page": 284,
+          "sequence": 1,
+          "chant_id": 7286,
+          "usage": "an",
+          "incipit": "Repleti sunt omnes"
+        },
+        {
+          "page_raw": "284",
+          "page": 284,
+          "sequence": 2,
+          "chant_id": 4503,
+          "usage": "ca",
+          "incipit": "Salus et gloria"
+        },
+        {
+          "page_raw": "286",
+          "page": 286,
+          "sequence": 1,
+          "chant_id": 7287,
+          "usage": "an",
+          "incipit": "Hodie completi sunt"
+        },
+        {
+          "page_raw": "289",
+          "page": 289,
+          "sequence": 1,
+          "chant_id": 9182,
+          "usage": "an",
+          "incipit": "Ecce Agnus Dei"
+        },
+        {
+          "page_raw": "292",
+          "page": 292,
+          "sequence": 1,
+          "chant_id": 4315,
+          "usage": "an",
+          "incipit": "Vos estis lux mundi"
+        },
+        {
+          "page_raw": "294",
+          "page": 294,
+          "sequence": 1,
+          "chant_id": 18656,
+          "usage": "an",
+          "incipit": "Si offers...alleluia"
+        },
+        {
+          "page_raw": "295",
+          "page": 295,
+          "sequence": 1,
+          "chant_id": 4333,
+          "usage": "an",
+          "incipit": "Estote ergo vos"
+        },
+        {
+          "page_raw": "300",
+          "page": 300,
+          "sequence": 1,
+          "chant_id": 7875,
+          "usage": "an",
+          "incipit": "Qui perdiderit"
+        },
+        {
+          "page_raw": "301",
+          "page": 301,
+          "sequence": 1,
+          "chant_id": 7876,
+          "usage": "an",
+          "incipit": "Tollite iugum meum"
+        },
+        {
+          "page_raw": "305",
+          "page": 305,
+          "sequence": 1,
+          "chant_id": 7907,
+          "usage": "an",
+          "incipit": "Simile est... sagenae"
+        },
+        {
+          "page_raw": "307",
+          "page": 307,
+          "sequence": 1,
+          "chant_id": 7908,
+          "usage": "an",
+          "incipit": "Continuo Iesus"
+        },
+        {
+          "page_raw": "312",
+          "page": 312,
+          "sequence": 1,
+          "chant_id": 7912,
+          "usage": "an",
+          "incipit": "Qui enim voluerit"
+        },
+        {
+          "page_raw": "314",
+          "page": 314,
+          "sequence": 1,
+          "chant_id": 4625,
+          "usage": "an",
+          "incipit": "Dixit paterfamilias"
+        },
+        {
+          "page_raw": "318",
+          "page": 318,
+          "sequence": 1,
+          "chant_id": 7935,
+          "usage": "an",
+          "incipit": "Intravit autem rex"
+        },
+        {
+          "page_raw": "319",
+          "page": 319,
+          "sequence": 1,
+          "chant_id": 4634,
+          "usage": "an",
+          "incipit": "Reddite ergo"
+        },
+        {
+          "page_raw": "322",
+          "page": 322,
+          "sequence": 1,
+          "chant_id": 7977,
+          "usage": "an",
+          "incipit": "Dum autem irent"
+        },
+        {
+          "page_raw": "323",
+          "page": 323,
+          "sequence": 1,
+          "chant_id": 7987,
+          "usage": "an",
+          "incipit": "Serve bone et fidelis quia"
+        },
+        {
+          "page_raw": "324",
+          "page": 324,
+          "sequence": 1,
+          "chant_id": 7656,
+          "usage": "an",
+          "incipit": "Dixit Andreas"
+        },
+        {
+          "page_raw": "325",
+          "page": 325,
+          "sequence": 1,
+          "chant_id": 14143,
+          "usage": "an",
+          "incipit": "Ambulans Iesus"
+        },
+        {
+          "page_raw": "327",
+          "page": 327,
+          "sequence": 1,
+          "chant_id": 7665,
+          "usage": "an",
+          "incipit": "Aliis civitatibus"
+        },
+        {
+          "page_raw": "327",
+          "page": 327,
+          "sequence": 2,
+          "chant_id": 7658,
+          "usage": "an",
+          "incipit": "Mirabantur omnes"
+        },
+        {
+          "page_raw": "331",
+          "page": 331,
+          "sequence": 1,
+          "chant_id": 4635,
+          "usage": "an",
+          "incipit": "Dixit Iesus ad legisperitos"
+        },
+        {
+          "page_raw": "331",
+          "page": 331,
+          "sequence": 2,
+          "chant_id": 8141,
+          "usage": "an",
+          "incipit": "Nemo mittit vinum novum"
+        },
+        {
+          "page_raw": "332",
+          "page": 332,
+          "sequence": 1,
+          "chant_id": 8050,
+          "usage": "an",
+          "incipit": "Dixit quidam"
+        },
+        {
+          "page_raw": "338",
+          "page": 338,
+          "sequence": 1,
+          "chant_id": 8144,
+          "usage": "an",
+          "incipit": "Videns Iesus multam turbam"
+        },
+        {
+          "page_raw": "340",
+          "page": 340,
+          "sequence": 1,
+          "chant_id": 8145,
+          "usage": "an",
+          "incipit": "Ut autem saturati"
+        },
+        {
+          "page_raw": "341",
+          "page": 341,
+          "sequence": 1,
+          "chant_id": 8049,
+          "usage": "an",
+          "incipit": "Dixit Dominus Iesus Ego"
+        },
+        {
+          "page_raw": "343",
+          "page": 343,
+          "sequence": 1,
+          "chant_id": 8047,
+          "usage": "an",
+          "incipit": "Caro mea vere"
+        },
+        {
+          "page_raw": "344",
+          "page": 344,
+          "sequence": 1,
+          "chant_id": 8140,
+          "usage": "an",
+          "incipit": "Dixit Simon Petrus"
+        },
+        {
+          "page_raw": "344",
+          "page": 344,
+          "sequence": 2,
+          "chant_id": 8142,
+          "usage": "an",
+          "incipit": "Non quod intrat"
+        },
+        {
+          "page_raw": "345",
+          "page": 345,
+          "sequence": 1,
+          "chant_id": 8143,
+          "usage": "an",
+          "incipit": "Quanto eis praecipiebat"
+        },
+        {
+          "page_raw": "347",
+          "page": 347,
+          "sequence": 1,
+          "chant_id": 7408,
+          "usage": "an",
+          "incipit": "Qui major"
+        },
+        {
+          "page_raw": "347",
+          "page": 347,
+          "sequence": 2,
+          "chant_id": 7368,
+          "usage": "an",
+          "incipit": "Tradetur enim gentibus"
+        },
+        {
+          "page_raw": "349",
+          "page": 349,
+          "sequence": 1,
+          "chant_id": 8188,
+          "usage": "an",
+          "incipit": "Sinite parvulos"
+        },
+        {
+          "page_raw": "350",
+          "page": 350,
+          "sequence": 1,
+          "chant_id": 8189,
+          "usage": "an",
+          "incipit": "Si vis perfectus esse"
+        },
+        {
+          "page_raw": "352",
+          "page": 352,
+          "sequence": 1,
+          "chant_id": 8190,
+          "usage": "an",
+          "incipit": "Quicumque voluerit"
+        },
+        {
+          "page_raw": "354",
+          "page": 354,
+          "sequence": 1,
+          "chant_id": 8048,
+          "usage": "an",
+          "incipit": "Diligamus nos"
+        },
+        {
+          "page_raw": "355",
+          "page": 355,
+          "sequence": 1,
+          "chant_id": 8191,
+          "usage": "an",
+          "incipit": "Vidua illa pauper"
+        },
+        {
+          "page_raw": "356",
+          "page": 356,
+          "sequence": 1,
+          "chant_id": 7369,
+          "usage": "an",
+          "incipit": "Amen dico vobis quia non"
+        },
+        {
+          "page_raw": "358",
+          "page": 358,
+          "sequence": 1,
+          "chant_id": 7657,
+          "usage": "an",
+          "incipit": "Cum plicuisset librum"
+        },
+        {
+          "page_raw": "359",
+          "page": 359,
+          "sequence": 1,
+          "chant_id": 7659,
+          "usage": "an",
+          "incipit": "Surrexerunt omnes"
+        },
+        {
+          "page_raw": "363",
+          "page": 363,
+          "sequence": 1,
+          "chant_id": 8260,
+          "usage": "an",
+          "incipit": "Non potest arbor bona"
+        },
+        {
+          "page_raw": "369",
+          "page": 369,
+          "sequence": 1,
+          "chant_id": 8685,
+          "usage": "an",
+          "incipit": "Vulpes foveas"
+        },
+        {
+          "page_raw": "376",
+          "page": 376,
+          "sequence": 1,
+          "chant_id": 8844,
+          "usage": "an",
+          "incipit": "Multi venient"
+        },
+        {
+          "page_raw": "377",
+          "page": 377,
+          "sequence": 1,
+          "chant_id": 8845,
+          "usage": "an",
+          "incipit": "Omnis qui se exaltat"
+        },
+        {
+          "page_raw": "378",
+          "page": 378,
+          "sequence": 1,
+          "chant_id": 8846,
+          "usage": "an",
+          "incipit": "Christus nobis dicit"
+        },
+        {
+          "page_raw": "381",
+          "page": 381,
+          "sequence": 1,
+          "chant_id": 7552,
+          "usage": "an",
+          "incipit": "Dives ille"
+        },
+        {
+          "page_raw": "382",
+          "page": 382,
+          "sequence": 1,
+          "chant_id": 7553,
+          "usage": "an",
+          "incipit": "Sic et vos"
+        },
+        {
+          "page_raw": "385",
+          "page": 385,
+          "sequence": 1,
+          "chant_id": 7601,
+          "usage": "an",
+          "incipit": "Descendit hic"
+        },
+        {
+          "page_raw": "385",
+          "page": 385,
+          "sequence": 2,
+          "chant_id": 20040,
+          "usage": "an",
+          "incipit": "Stans a longe"
+        },
+        {
+          "page_raw": "387",
+          "page": 387,
+          "sequence": 1,
+          "chant_id": 7605,
+          "usage": "an",
+          "incipit": "Ego sum Deus Abraham"
+        },
+        {
+          "page_raw": "387",
+          "page": 387,
+          "sequence": 2,
+          "chant_id": 7604,
+          "usage": "an",
+          "incipit": "Venit Filius hominis"
+        },
+        {
+          "page_raw": "389",
+          "page": 389,
+          "sequence": 1,
+          "chant_id": 7606,
+          "usage": "an",
+          "incipit": "Trademini autem"
+        },
+        {
+          "page_raw": "403",
+          "page": 403,
+          "sequence": 1,
+          "chant_id": 7859,
+          "usage": "an",
+          "incipit": "O vera"
+        },
+        {
+          "page_raw": "405",
+          "page": 405,
+          "sequence": 1,
+          "chant_id": 7860,
+          "usage": "an",
+          "incipit": "Sanctus Sanctus Sanctus"
+        },
+        {
+          "page_raw": "411",
+          "page": 411,
+          "sequence": 1,
+          "chant_id": 16197,
+          "usage": "an",
+          "incipit": "Qui pacem"
+        },
+        {
+          "page_raw": "412",
+          "page": 412,
+          "sequence": 1,
+          "chant_id": 16198,
+          "usage": "an",
+          "incipit": "Amen amen dico vobis: Non Móyses"
+        },
+        {
+          "page_raw": "413",
+          "page": 413,
+          "sequence": 1,
+          "chant_id": 16199,
+          "usage": "an",
+          "incipit": "O quam suavis est"
+        },
+        {
+          "page_raw": "414",
+          "page": 414,
+          "sequence": 1,
+          "chant_id": 7523,
+          "usage": "hy",
+          "incipit": "Pange lingua... Corporis"
+        },
+        {
+          "page_raw": "416",
+          "page": 416,
+          "sequence": 1,
+          "chant_id": 7524,
+          "usage": "an",
+          "incipit": "Sacerdos in aeternum"
+        },
+        {
+          "page_raw": "417",
+          "page": 417,
+          "sequence": 1,
+          "chant_id": 7525,
+          "usage": "an",
+          "incipit": "Calicem salutaris accipiam et sacrificabo"
+        },
+        {
+          "page_raw": "418",
+          "page": 418,
+          "sequence": 1,
+          "chant_id": 7527,
+          "usage": "ca",
+          "incipit": "Salus et gloria"
+        },
+        {
+          "page_raw": "418",
+          "page": 418,
+          "sequence": 2,
+          "chant_id": 7526,
+          "usage": "an",
+          "incipit": "Tu es via"
+        },
+        {
+          "page_raw": "420",
+          "page": 420,
+          "sequence": 1,
+          "chant_id": 7528,
+          "usage": "rb",
+          "incipit": "Panem caeli"
+        },
+        {
+          "page_raw": "421",
+          "page": 421,
+          "sequence": 1,
+          "chant_id": 7529,
+          "usage": "an",
+          "incipit": "O sacrum convivium"
+        },
+        {
+          "page_raw": "423",
+          "page": 423,
+          "sequence": 1,
+          "chant_id": 20700,
+          "usage": "an",
+          "incipit": "In caritate"
+        },
+        {
+          "page_raw": "434",
+          "page": 434,
+          "sequence": 1,
+          "chant_id": 10076,
+          "usage": "an",
+          "incipit": "Pacificus vocabitur"
+        },
+        {
+          "page_raw": "435",
+          "page": 435,
+          "sequence": 1,
+          "chant_id": 16101,
+          "usage": "an",
+          "incipit": "Christo datus est"
+        },
+        {
+          "page_raw": "435",
+          "page": 435,
+          "sequence": 2,
+          "chant_id": 9200,
+          "usage": "an",
+          "incipit": "Regnum eius"
+        },
+        {
+          "page_raw": "436",
+          "page": 436,
+          "sequence": 1,
+          "chant_id": 9201,
+          "usage": "rb",
+          "incipit": "Tua est magnificentia"
+        },
+        {
+          "page_raw": "440",
+          "page": 440,
+          "sequence": 1,
+          "chant_id": 7607,
+          "usage": "an",
+          "incipit": "Regnum tuum"
+        },
+        {
+          "page_raw": "441",
+          "page": 441,
+          "sequence": 1,
+          "chant_id": 7608,
+          "usage": "an",
+          "incipit": "Habet in vestimento"
+        },
+        {
+          "page_raw": "444",
+          "page": 444,
+          "sequence": 1,
+          "chant_id": 7610,
+          "usage": "an",
+          "incipit": "Data est mihi"
+        },
+        {
+          "page_raw": "444",
+          "page": 444,
+          "sequence": 2,
+          "chant_id": 7609,
+          "usage": "rb",
+          "incipit": "Sedes tua Deus"
+        },
+        {
+          "page_raw": "450",
+          "page": 450,
+          "sequence": 1,
+          "chant_id": 18101,
+          "usage": "an",
+          "incipit": "Domine clamavi ad te"
+        },
+        {
+          "page_raw": "451",
+          "page": 451,
+          "sequence": 1,
+          "chant_id": 18102,
+          "usage": "an",
+          "incipit": "Portio mea Domine"
+        },
+        {
+          "page_raw": "452",
+          "page": 452,
+          "sequence": 1,
+          "chant_id": 18103,
+          "usage": "an",
+          "incipit": "Humiliavit semetipsum"
+        },
+        {
+          "page_raw": "453",
+          "page": 453,
+          "sequence": 1,
+          "chant_id": 18104,
+          "usage": "rb",
+          "incipit": "Quam magnificata sunt"
+        },
+        {
+          "page_raw": "454",
+          "page": 454,
+          "sequence": 1,
+          "chant_id": 4142,
+          "usage": "hy",
+          "incipit": "Lucis Creator optime"
+        },
+        {
+          "page_raw": "456",
+          "page": 456,
+          "sequence": 1,
+          "chant_id": 7407,
+          "usage": "an",
+          "incipit": "Ex AEgypto"
+        },
+        {
+          "page_raw": "456",
+          "page": 456,
+          "sequence": 2,
+          "chant_id": 4331,
+          "usage": "an",
+          "incipit": "Virgam virtutis"
+        },
+        {
+          "page_raw": "459",
+          "page": 459,
+          "sequence": 1,
+          "chant_id": 4324,
+          "usage": "rb",
+          "incipit": "Benedictus es Domine"
+        },
+        {
+          "page_raw": "459",
+          "page": 459,
+          "sequence": 2,
+          "chant_id": 7544,
+          "usage": "rb",
+          "incipit": "Benedictus es Domine"
+        },
+        {
+          "page_raw": "460",
+          "page": 460,
+          "sequence": 1,
+          "chant_id": 20041,
+          "usage": null,
+          "incipit": "Rerum Deus fons"
+        },
+        {
+          "page_raw": "465",
+          "page": 465,
+          "sequence": 1,
+          "chant_id": 20039,
+          "usage": "rb",
+          "incipit": "A solis ortu"
+        },
+        {
+          "page_raw": "466",
+          "page": 466,
+          "sequence": 1,
+          "chant_id": 4267,
+          "usage": "hy",
+          "incipit": "O lux beata Trinitas"
+        },
+        {
+          "page_raw": "467",
+          "page": 467,
+          "sequence": 1,
+          "chant_id": 4266,
+          "usage": "an",
+          "incipit": "Iuravit Dominus"
+        },
+        {
+          "page_raw": "467",
+          "page": 467,
+          "sequence": 2,
+          "chant_id": 4316,
+          "usage": "an",
+          "incipit": "Nos qui vivimus"
+        },
+        {
+          "page_raw": "469",
+          "page": 469,
+          "sequence": 1,
+          "chant_id": 4317,
+          "usage": "ca",
+          "incipit": "Salus et gloria"
+        },
+        {
+          "page_raw": "471",
+          "page": 471,
+          "sequence": 1,
+          "chant_id": 4320,
+          "usage": "rb",
+          "incipit": "Magnus Dominus noster"
+        },
+        {
+          "page_raw": "479",
+          "page": 479,
+          "sequence": 1,
+          "chant_id": 4143,
+          "usage": "an",
+          "incipit": "Dixit Dominus Domino meo"
+        },
+        {
+          "page_raw": "479",
+          "page": 479,
+          "sequence": 2,
+          "chant_id": 4144,
+          "usage": "an",
+          "incipit": "Fidelia omnia"
+        },
+        {
+          "page_raw": "480",
+          "page": 480,
+          "sequence": 1,
+          "chant_id": 4145,
+          "usage": "ca",
+          "incipit": "Salus et gloria"
+        },
+        {
+          "page_raw": "490",
+          "page": 490,
+          "sequence": 1,
+          "chant_id": 4334,
+          "usage": "an",
+          "incipit": "Ex utero ante luciferum"
+        },
+        {
+          "page_raw": "490",
+          "page": 490,
+          "sequence": 2,
+          "chant_id": 4340,
+          "usage": "an",
+          "incipit": "In mandatis"
+        },
+        {
+          "page_raw": "499",
+          "page": 499,
+          "sequence": 1,
+          "chant_id": 16984,
+          "usage": "an",
+          "incipit": "Scriptum es in lege"
+        },
+        {
+          "page_raw": "500",
+          "page": 500,
+          "sequence": 1,
+          "chant_id": 16985,
+          "usage": "an",
+          "incipit": "Adorna thalamum tuum"
+        },
+        {
+          "page_raw": "501",
+          "page": 501,
+          "sequence": 1,
+          "chant_id": 9669,
+          "usage": "an",
+          "incipit": "Homo erat in Ierusalem"
+        },
+        {
+          "page_raw": "502",
+          "page": 502,
+          "sequence": 1,
+          "chant_id": 9670,
+          "usage": "rb",
+          "incipit": "Notum fecit Dominus salutare"
+        },
+        {
+          "page_raw": "503",
+          "page": 503,
+          "sequence": 1,
+          "chant_id": 16986,
+          "usage": "an",
+          "incipit": "Senex puerum portabat"
+        },
+        {
+          "page_raw": "505",
+          "page": 505,
+          "sequence": 1,
+          "chant_id": 16981,
+          "usage": "an",
+          "incipit": "Responsum accepit Simeon"
+        },
+        {
+          "page_raw": "506",
+          "page": 506,
+          "sequence": 1,
+          "chant_id": 16983,
+          "usage": "an",
+          "incipit": "Viderunt oculi mei"
+        },
+        {
+          "page_raw": "507",
+          "page": 507,
+          "sequence": 1,
+          "chant_id": 16982,
+          "usage": "an",
+          "incipit": "Obtulerunt pro eo Domino"
+        },
+        {
+          "page_raw": "508",
+          "page": 508,
+          "sequence": 1,
+          "chant_id": 4308,
+          "usage": "an",
+          "incipit": "Hodie beata"
+        },
+        {
+          "page_raw": "519",
+          "page": 519,
+          "sequence": 1,
+          "chant_id": 17637,
+          "usage": "an",
+          "incipit": "Iacob autem"
+        },
+        {
+          "page_raw": "520",
+          "page": 520,
+          "sequence": 1,
+          "chant_id": 17638,
+          "usage": "an",
+          "incipit": "Missus est Angelus Gabriel (19 Martii)"
+        },
+        {
+          "page_raw": "521",
+          "page": 521,
+          "sequence": 1,
+          "chant_id": 17639,
+          "usage": "an",
+          "incipit": "Cum esset desponsata (19 Martii)"
+        },
+        {
+          "page_raw": "523",
+          "page": 523,
+          "sequence": 1,
+          "chant_id": 17641,
+          "usage": "an",
+          "incipit": "Ecce fidelis servus"
+        },
+        {
+          "page_raw": "525",
+          "page": 525,
+          "sequence": 1,
+          "chant_id": 17649,
+          "usage": "an",
+          "incipit": "Post triduum"
+        },
+        {
+          "page_raw": "527",
+          "page": 527,
+          "sequence": 1,
+          "chant_id": 17650,
+          "usage": "an",
+          "incipit": "Dixit mater eius"
+        },
+        {
+          "page_raw": "528",
+          "page": 528,
+          "sequence": 1,
+          "chant_id": 17661,
+          "usage": "rb",
+          "incipit": "Iustus germinabit (Tempore paschali)"
+        },
+        {
+          "page_raw": "528",
+          "page": 528,
+          "sequence": 2,
+          "chant_id": 17640,
+          "usage": "rb",
+          "incipit": "Iustus germinabit"
+        },
+        {
+          "page_raw": "529",
+          "page": 529,
+          "sequence": 1,
+          "chant_id": 17665,
+          "usage": "an",
+          "incipit": "Ipse Iesus"
+        },
+        {
+          "page_raw": "531",
+          "page": 531,
+          "sequence": 1,
+          "chant_id": 17679,
+          "usage": "an",
+          "incipit": "Egredietur virga"
+        },
+        {
+          "page_raw": "532",
+          "page": 532,
+          "sequence": 1,
+          "chant_id": 17681,
+          "usage": "an",
+          "incipit": "Dabit ei Dominus"
+        },
+        {
+          "page_raw": "533",
+          "page": 533,
+          "sequence": 1,
+          "chant_id": 4486,
+          "usage": "an",
+          "incipit": "Verbum supernum a Patre"
+        },
+        {
+          "page_raw": "534",
+          "page": 534,
+          "sequence": 1,
+          "chant_id": 17682,
+          "usage": "rb",
+          "incipit": "Germinavit Radix Iesse"
+        },
+        {
+          "page_raw": "535",
+          "page": 535,
+          "sequence": 1,
+          "chant_id": 17683,
+          "usage": "rb",
+          "incipit": "Germinavit Radix Iesse (Tempore paschali)"
+        },
+        {
+          "page_raw": "535",
+          "page": 535,
+          "sequence": 2,
+          "chant_id": 17684,
+          "usage": "an",
+          "incipit": "Spiritus Sanctus"
+        },
+        {
+          "page_raw": "537",
+          "page": 537,
+          "sequence": 1,
+          "chant_id": 17724,
+          "usage": "an",
+          "incipit": "Angelus Domini nuntiavit"
+        },
+        {
+          "page_raw": "538",
+          "page": 538,
+          "sequence": 1,
+          "chant_id": 17725,
+          "usage": "an",
+          "incipit": "Ne timeas Maria (In Annuntiatione)"
+        },
+        {
+          "page_raw": "539",
+          "page": 539,
+          "sequence": 1,
+          "chant_id": 17726,
+          "usage": "an",
+          "incipit": "Ecce ancilla Domini (In Annuntiatione)"
+        },
+        {
+          "page_raw": "540",
+          "page": 540,
+          "sequence": 1,
+          "chant_id": 17727,
+          "usage": "rb",
+          "incipit": "Verbum caro factum est (In Annuntiatione)"
+        },
+        {
+          "page_raw": "540",
+          "page": 540,
+          "sequence": 2,
+          "chant_id": 17728,
+          "usage": "rb",
+          "incipit": "Verbum caro factum est (In Annuntiatione, Tempore paschali)"
+        },
+        {
+          "page_raw": "541",
+          "page": 541,
+          "sequence": 1,
+          "chant_id": 17729,
+          "usage": "an",
+          "incipit": "Gabriel angelus locutus est Marie"
+        },
+        {
+          "page_raw": "567",
+          "page": 567,
+          "sequence": 1,
+          "chant_id": 9186,
+          "usage": "an",
+          "incipit": "Inter natos"
+        },
+        {
+          "page_raw": "572",
+          "page": 572,
+          "sequence": 1,
+          "chant_id": 8148,
+          "usage": "rb",
+          "incipit": "Parate vias Domini"
+        },
+        {
+          "page_raw": "611",
+          "page": 611,
+          "sequence": 1,
+          "chant_id": 7910,
+          "usage": "rb",
+          "incipit": "Magnificentia"
+        },
+        {
+          "page_raw": "611",
+          "page": 611,
+          "sequence": 2,
+          "chant_id": 7909,
+          "usage": "an",
+          "incipit": "Vox de caelis sonuit"
+        },
+        {
+          "page_raw": "626",
+          "page": 626,
+          "sequence": 1,
+          "chant_id": 10576,
+          "usage": "an",
+          "incipit": "Quae est ista quae ascendit"
+        },
+        {
+          "page_raw": "631",
+          "page": 631,
+          "sequence": 1,
+          "chant_id": 10565,
+          "usage": "an",
+          "incipit": "Assumpta est Maria"
+        },
+        {
+          "page_raw": "664",
+          "page": 664,
+          "sequence": 1,
+          "chant_id": 16181,
+          "usage": "an",
+          "incipit": "Lux perpétua"
+        },
+        {
+          "page_raw": "665",
+          "page": 665,
+          "sequence": 1,
+          "chant_id": 16182,
+          "usage": "an",
+          "incipit": "In civitáte Dómini"
+        },
+        {
+          "page_raw": "666",
+          "page": 666,
+          "sequence": 1,
+          "chant_id": 16183,
+          "usage": "an",
+          "incipit": "Cantábant sancti cánticum novum"
+        },
+        {
+          "page_raw": "668",
+          "page": 668,
+          "sequence": 1,
+          "chant_id": 16184,
+          "usage": "an",
+          "incipit": "Angeli, archágeli"
+        },
+        {
+          "page_raw": "673",
+          "page": 673,
+          "sequence": 1,
+          "chant_id": 16216,
+          "usage": "an",
+          "incipit": "Deus tentávit illos"
+        },
+        {
+          "page_raw": "674",
+          "page": 674,
+          "sequence": 1,
+          "chant_id": 16217,
+          "usage": "an",
+          "incipit": "Redemisti nos Domine"
+        },
+        {
+          "page_raw": "675",
+          "page": 675,
+          "sequence": 1,
+          "chant_id": 16219,
+          "usage": "an",
+          "incipit": "O quam gloriósum est regnum"
+        },
+        {
+          "page_raw": "675",
+          "page": 675,
+          "sequence": 2,
+          "chant_id": 16218,
+          "usage": "rb",
+          "incipit": "Sancti et iusti, in Dómino gaudéte"
+        },
+        {
+          "page_raw": "681",
+          "page": 681,
+          "sequence": 1,
+          "chant_id": 16124,
+          "usage": "an",
+          "incipit": "Odor tuus"
+        },
+        {
+          "page_raw": "682",
+          "page": 682,
+          "sequence": 1,
+          "chant_id": 16125,
+          "usage": "an",
+          "incipit": "Benedícite Dómino in ópere suo"
+        },
+        {
+          "page_raw": "683",
+          "page": 683,
+          "sequence": 1,
+          "chant_id": 16126,
+          "usage": "an",
+          "incipit": "Ave Maria ... alleluia"
+        },
+        {
+          "page_raw": "684",
+          "page": 684,
+          "sequence": 1,
+          "chant_id": 16128,
+          "usage": "an",
+          "incipit": "Beatam me dicent ... quia fecit."
+        },
+        {
+          "page_raw": "684",
+          "page": 684,
+          "sequence": 2,
+          "chant_id": 16127,
+          "usage": "rb",
+          "incipit": "Exaltabo te"
+        },
+        {
+          "page_raw": "687",
+          "page": 687,
+          "sequence": 1,
+          "chant_id": 16160,
+          "usage": "an",
+          "incipit": "Tota pulchra es Maria (Ant)"
+        },
+        {
+          "page_raw": "688",
+          "page": 688,
+          "sequence": 1,
+          "chant_id": 16161,
+          "usage": "an",
+          "incipit": "Tu gloria Jerusalem"
+        },
+        {
+          "page_raw": "690",
+          "page": 690,
+          "sequence": 1,
+          "chant_id": 16163,
+          "usage": "an",
+          "incipit": "Hódie egréssa est"
+        },
+        {
+          "page_raw": "690",
+          "page": 690,
+          "sequence": 2,
+          "chant_id": 16162,
+          "usage": "rb",
+          "incipit": "In hoc cognóvi"
+        },
+        {
+          "page_raw": "715",
+          "page": 715,
+          "sequence": 1,
+          "chant_id": 17940,
+          "usage": "an",
+          "incipit": "Venientes venient"
+        },
+        {
+          "page_raw": "716",
+          "page": 716,
+          "sequence": 1,
+          "chant_id": 4569,
+          "usage": "an",
+          "incipit": "Iam non dicam"
+        },
+        {
+          "page_raw": "737",
+          "page": 737,
+          "sequence": 1,
+          "chant_id": 7864,
+          "usage": "or",
+          "incipit": "Deus in adiutorium (ad LM et Vesp. in sollemnitatibus)"
+        },
+        {
+          "page_raw": "737",
+          "page": 737,
+          "sequence": 2,
+          "chant_id": 4121,
+          "usage": "or",
+          "incipit": "Deus in adiutorium (tonus ferialis)"
+        },
+        {
+          "page_raw": "738",
+          "page": 738,
+          "sequence": 1,
+          "chant_id": 18352,
+          "usage": "or",
+          "incipit": "Tonus I"
+        },
+        {
+          "page_raw": "739",
+          "page": 739,
+          "sequence": 1,
+          "chant_id": 18354,
+          "usage": null,
+          "incipit": "Tonus II*"
+        },
+        {
+          "page_raw": "739",
+          "page": 739,
+          "sequence": 2,
+          "chant_id": 18355,
+          "usage": "or",
+          "incipit": "Tonus II*"
+        },
+        {
+          "page_raw": "739",
+          "page": 739,
+          "sequence": 3,
+          "chant_id": 18353,
+          "usage": null,
+          "incipit": "Tonus II"
+        },
+        {
+          "page_raw": "740",
+          "page": 740,
+          "sequence": 1,
+          "chant_id": 18356,
+          "usage": "or",
+          "incipit": "Tonus III"
+        },
+        {
+          "page_raw": "758",
+          "page": 758,
+          "sequence": 1,
+          "chant_id": 4321,
+          "usage": "or",
+          "incipit": "Pater noster (ferialis)"
+        },
+        {
+          "page_raw": "761",
+          "page": 761,
+          "sequence": 1,
+          "chant_id": 4322,
+          "usage": "or",
+          "incipit": "Dominus vobiscum ... Benedicat vos"
+        },
+        {
+          "page_raw": "762",
+          "page": 762,
+          "sequence": 1,
+          "chant_id": 17802,
+          "usage": "or",
+          "incipit": "Ite in pace, alleluia (Ad Vesperas)"
+        },
+        {
+          "page_raw": "762",
+          "page": 762,
+          "sequence": 2,
+          "chant_id": 4323,
+          "usage": "or",
+          "incipit": "Ite in pace"
+        },
+        {
+          "page_raw": "762",
+          "page": 762,
+          "sequence": 3,
+          "chant_id": 7835,
+          "usage": "va",
+          "incipit": "Ite in pace alleluia"
+        },
+        {
+          "page_raw": "764",
+          "page": 764,
+          "sequence": 1,
+          "chant_id": 16665,
+          "usage": "or",
+          "incipit": "Benedicamus Domino (In Festis et infra octavam Natitivatis Domini)"
+        },
+        {
+          "page_raw": "764",
+          "page": 764,
+          "sequence": 2,
+          "chant_id": 16129,
+          "usage": "or",
+          "incipit": "Benedicamus Dómino (In Sollemnitatibus et Festis B. V. M.)"
+        },
+        {
+          "page_raw": "765",
+          "page": 765,
+          "sequence": 1,
+          "chant_id": 3972,
+          "usage": "or",
+          "incipit": "Benedicamus Domino VI"
+        },
+        {
+          "page_raw": "765",
+          "page": 765,
+          "sequence": 2,
+          "chant_id": 16976,
+          "usage": "or",
+          "incipit": "Benedicamus Domino VII. In Dominicis per Annum"
+        }
+      ]
+    }
+  }
+}

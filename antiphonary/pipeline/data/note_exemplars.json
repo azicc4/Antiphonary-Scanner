@@ -1,0 +1,99 @@
+{
+  "head_size": [
+    32,
+    29
+  ],
+  "stem_size": [
+    34,
+    61
+  ],
+  "head": {
+    "punctum": {
+      "row": 0,
+      "count": 1200
+    },
+    "liquescent": {
+      "row": 34800,
+      "count": 210
+    },
+    "oriscus": {
+      "row": 40890,
+      "count": 162
+    },
+    "inclinatum": {
+      "row": 45588,
+      "count": 504
+    },
+    "quilisma": {
+      "row": 60204,
+      "count": 93
+    },
+    "stropha": {
+      "row": 62901,
+      "count": 17
+    }
+  },
+  "stem": {
+    "virga": {
+      "row": 63394,
+      "count": 167
+    },
+    "plain": {
+      "row": 73581,
+      "count": 1200
+    }
+  },
+  "built_from_chants": 209,
+  "measured": {
+    "punctum": {
+      "f1": 0.985,
+      "precision": 0.996,
+      "recall": 0.974,
+      "n": 10429
+    },
+    "liquescent": {
+      "f1": 0.834,
+      "precision": 0.817,
+      "recall": 0.852,
+      "n": 210
+    },
+    "oriscus": {
+      "f1": 0.94,
+      "precision": 0.913,
+      "recall": 0.969,
+      "n": 162
+    },
+    "inclinatum": {
+      "f1": 0.995,
+      "precision": 0.99,
+      "recall": 1.0,
+      "n": 504
+    },
+    "quilisma": {
+      "f1": 0.963,
+      "precision": 0.957,
+      "recall": 0.968,
+      "n": 93
+    },
+    "cavum": {
+      "f1": 0.15,
+      "precision": 0.084,
+      "recall": 0.679,
+      "n": 28
+    },
+    "stropha": {
+      "f1": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "n": 17
+    },
+    "virga(stem)": {
+      "f1": 0.713,
+      "precision": 0.713,
+      "recall": 0.713,
+      "n": 167,
+      "threshold": 0.005
+    }
+  },
+  "stem_threshold": 0.005
+}

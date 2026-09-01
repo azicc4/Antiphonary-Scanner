@@ -1,0 +1,5 @@
+opencv-python>=4.10
+numpy>=1.26
+anthropic>=0.120
+rapidfuzz>=3.9
+pillow>=10.4

@@ -1,0 +1,506 @@
+{
+  "_about": {
+    "purpose": "Catalogue of square-notation neume forms: what each looks like, how it is sung, and how it is written in GABC. Used by the recogniser to interpret detected note groups, by the vision prompt as reference, and by scripts/verify_neumes.py as test data.",
+    "sources": [
+      "Table of Neumes (chant primer, user-supplied reference)",
+      "https://gregorio-project.github.io/gabc/details.html",
+      "https://gregorio-project.github.io/structure.html"
+    ],
+    "conventions": {
+      "positions": "GABC letters are staff POSITIONS, not pitches. The four staff lines are d f h j from the bottom; c e g i are the space below the staff and the three interior spaces; a b lie below the staff and k l m above.",
+      "reading_order": "Always left to right. Notes stacked at the same x are read BOTTOM TO TOP.",
+      "gabc_example": "Each entry's gabc field shows the form written on arbitrary positions; only the contour is meaningful."
+    },
+    "recognition": {
+      "built_from_chants": 209,
+      "kinds_recognised": [
+        "inclinatum",
+        "liquescent",
+        "oriscus",
+        "punctum",
+        "quilisma",
+        "stropha"
+      ],
+      "note_detection": "Head detection searches six sizes (notes.HEAD_SCALES) rather than one, because a liquescent head underfills a full-size window and scores below threshold by construction. Measured on the benchmark, note-sequence F1 rose from 89.3% to 95.0%.",
+      "lexicon": "Lyric text is corrected against pipeline/data/lexicon.json, 19,552 chant-Latin words carrying their accents and syllable divisions, harvested from 18,745 corpus chants."
+    }
+  },
+  "shapes": {
+    "punctum": {
+      "glyph": "square",
+      "gabc": "g",
+      "description": "Plain square note, the default note head.",
+      "detect": {
+        "outline": "filled square",
+        "width_profile": "constant from top to bottom of the head",
+        "size_ratio": {
+          "width": 0.53,
+          "height": 0.65,
+          "of": "staff line spacing"
+        },
+        "measured": "Recognised by exemplar matching against 209 labelled chants: 97% F1 (100% precision, 95% recall) on 10417 held-out examples."
+      }
+    },
+    "punctum_inclinatum": {
+      "glyph": "diamond",
+      "aka": [
+        "rhombus"
+      ],
+      "gabc": "G",
+      "description": "Diamond (lozenge) note. Written by UPPERCASING the position letter.",
+      "detect": {
+        "outline": "diamond, tapering to points top and bottom",
+        "width_profile": "maximum at the vertical centre, near zero at top and bottom",
+        "context": "Appears in DESCENDING runs (see climacus), never as the member of a vertical stack. A lone diamond among squares is almost always a misread square.",
+        "measured": "Recognised by exemplar matching against 209 labelled chants: 100% F1 (99% precision, 100% recall) on 504 held-out examples."
+      }
+    },
+    "virga": {
+      "glyph": "square with a stem hanging from the right",
+      "gabc": "gv",
+      "description": "Square note with a descending stem. Gregorio adds virgae automatically in most contexts; write v only when the stem is clearly present on a standalone note.",
+      "detect": {
+        "outline": "square plus a thin vertical tail on the right",
+        "measured": "Recognised by exemplar matching against 209 labelled chants: 78% F1 (71% precision, 87% recall) on 167 held-out examples."
+      }
+    },
+    "quilisma": {
+      "glyph": "jagged, toothed, wavy note",
+      "gabc": "gw",
+      "description": "Sawtooth-edged note. It is the MIDDLE note of a three-note ascending group; the note before it is lengthened (expressed).",
+      "detect": {
+        "outline": "unmistakable sawtooth left edge",
+        "context": "inside an ascending group of three",
+        "measured": "Recognised by exemplar matching against 209 labelled chants: 98% F1 (99% precision, 97% recall) on 93 held-out examples."
+      }
+    },
+    "oriscus": {
+      "glyph": "small hook or comma joined into a neume",
+      "gabc": "go",
+      "variants": {
+        "go0": "pointing down",
+        "go1": "pointing up"
+      },
+      "description": "Curling note that joins the note beside it. Central to the salicus and the pressus.",
+      "detect": {
+        "outline": "small curling hook, wavy on one side; leans into the note beside it",
+        "context": "Never stands alone — it fuses with its neighbour, so an isolated oriscus is a misread.",
+        "measured": "Recognised by exemplar matching against 209 labelled chants: 93% F1 (90% precision, 97% recall) on 162 held-out examples."
+      }
+    },
+    "stropha": {
+      "glyph": "detached comma",
+      "aka": [
+        "apostropha"
+      ],
+      "gabc": "gs",
+      "description": "Small free-standing comma-shaped note. Appears repeated (see distropha, tristropha).",
+      "detect": {
+        "outline": "small comma or apostrophe, lighter than a full head",
+        "context": "Comes in repeated runs at one pitch — distropha (two), tristropha (three).",
+        "measured": "Recognised by exemplar matching against 209 labelled chants: 100% F1 (100% precision, 100% recall) on 17 held-out examples."
+      }
+    },
+    "liquescent_deminutus": {
+      "glyph": "noticeably smaller note closing a group",
+      "gabc": "g~",
+      "description": "Small note marking a diphthong (a-u) or a voiced consonant (l, m, n, j) in the Latin. Reduced, neither clearly rising nor falling.",
+      "detect": {
+        "size": "about two thirds of a full head",
+        "position": "at the end of its group",
+        "measured": "Recognised by exemplar matching against 209 labelled chants: 82% F1 (81% precision, 83% recall) on 210 held-out examples."
+      }
+    },
+    "liquescent_auctus_ascendens": {
+      "glyph": "smaller note closing a group, rising",
+      "gabc": "g<",
+      "description": "Liquescent whose small note rises from the one before it.",
+      "detect": {
+        "size": "a full-size head with a small head rising from its right",
+        "position": "at the end of its group"
+      }
+    },
+    "liquescent_auctus_descendens": {
+      "glyph": "smaller note closing a group, falling",
+      "gabc": "g>",
+      "description": "Liquescent whose small note falls from the one before it.",
+      "detect": {
+        "size": "a full-size head with a small head falling from its right",
+        "position": "at the end of its group"
+      }
+    },
+    "initio_debilis": {
+      "glyph": "smaller note opening a group",
+      "gabc": "-g",
+      "description": "Reduced note at the START of a neume. Written with a leading hyphen; the small note comes first.",
+      "detect": {
+        "size": "about two thirds of a full head",
+        "position": "at the start of its group"
+      }
+    },
+    "punctum_cavum": {
+      "glyph": "hollow square",
+      "gabc": "gr",
+      "description": "Outlined, unfilled note. Rare.",
+      "detect": {
+        "outline": "HOLLOW square — an outline with white inside, not a filled head",
+        "measured": "Documented but NOT recognised automatically: measured 3% F1 on 21 examples, below the floor for shipping. A template that cannot identify its own kind still competes for every other kind's heads, so shipping it would cost accuracy overall."
+      }
+    },
+    "linea_punctum": {
+      "glyph": "square with a line",
+      "gabc": "gR",
+      "description": "Distinct from the cavum. Rare.",
+      "detect": {
+        "outline": "head with a horizontal line beneath it",
+        "measured": "Documented but NOT yet recognised automatically: 12 instances in the whole 2.3M-note corpus."
+      }
+    }
+  },
+  "rhythm_marks": {
+    "mora": {
+      "gabc": "g.",
+      "glyph": "dot to the right of the note",
+      "effect": "lengthens the note"
+    },
+    "mora_double": {
+      "gabc": "g..",
+      "glyph": "two dots"
+    },
+    "episema_horizontal": {
+      "gabc": "g_",
+      "glyph": "short horizontal line above or below the note"
+    },
+    "episema_vertical": {
+      "gabc": "g'",
+      "aka": [
+        "ictus"
+      ],
+      "glyph": "short vertical tick below the note"
+    }
+  },
+  "neumes": [
+    {
+      "name": "punctum",
+      "notes": 1,
+      "gabc": "(g)",
+      "contour": "single",
+      "singing": "one note",
+      "detect": "a lone square head"
+    },
+    {
+      "name": "virga",
+      "notes": 1,
+      "gabc": "(gv)",
+      "contour": "single",
+      "singing": "one note",
+      "detect": "a lone square head with a stem on the right"
+    },
+    {
+      "name": "podatus",
+      "aka": [
+        "pes"
+      ],
+      "notes": 2,
+      "gabc": "(gh)",
+      "contour": "ascending",
+      "singing": "BOTTOM note sung first",
+      "detect": "TWO SQUARE heads stacked vertically at the same x, joined by a thin stem. Both heads are squares — never diamonds. Write the lower position first even though it is drawn below.",
+      "critical": "The commonest confusion: a stacked pair of squares is a podatus, not two diamonds. Diamonds do not stack."
+    },
+    {
+      "name": "clivis",
+      "notes": 2,
+      "gabc": "(hg)",
+      "contour": "down",
+      "singing": "two notes, falling",
+      "detect": {
+        "outline": "The first note carries a stem down its LEFT side and a second stem down its RIGHT; the right stem runs into the second note."
+      },
+      "aka": [
+        "flexa"
+      ],
+      "description": "Two-note descent, and the two-note member of the porrectus family of shapes."
+    },
+    {
+      "name": "torculus",
+      "notes": 3,
+      "gabc": "(ghg)",
+      "contour": "low-high-low",
+      "singing": "all notes of equal value, sung consecutively",
+      "detect": "three joined heads rising then falling"
+    },
+    {
+      "name": "porrectus",
+      "notes": 3,
+      "gabc": "(hgh)",
+      "contour": "down then up",
+      "singing": "three notes: high, low, high",
+      "detect": {
+        "ribbon": "A swooping diagonal that starts at the TOP LEFT, beside a vertical line, and sweeps down to the BOTTOM RIGHT, usually two staff positions below where it began.",
+        "first_note": "At the TOP LEFT of the ribbon, marked by the top of the vertical line. There is NO square head here - this is why a head detector alone loses the note entirely.",
+        "second_note": "At the bottom right, where the ribbon ends.",
+        "third_note": "A square sitting ABOVE where the ribbon ends, joined to it by a stem on its right.",
+        "measured": "Identified from grouping plus contour, not from the ribbon: a descent then an ascent inside one glyph is a porrectus and nothing else is. The ribbon trace CONFIRMS a porrectus the contour already found and locates the first note's position, which it gets right about 91% of the time; it is never used to propose one, because on its own it fires on only a third of real ribbons and is right only about a third of the times it fires."
+      },
+      "critical": "Routinely misread. The diagonal carries two pitches.",
+      "description": "Three-note figure whose first two notes are drawn as ONE thick diagonal ribbon - the swoosh - not as separate heads."
+    },
+    {
+      "name": "climacus",
+      "notes": "3+",
+      "gabc": "(hGF)",
+      "contour": "descending",
+      "singing": "all notes, including the small diamonds, are of equal value and sung consecutively",
+      "detect": "a square head followed by DESCENDING DIAMONDS. Uppercase every diamond.",
+      "note": "This is where inclinata legitimately appear: a descending diagonal run, never a vertical stack."
+    },
+    {
+      "name": "scandicus",
+      "notes": 3,
+      "gabc": "(fgh)",
+      "contour": "ascending",
+      "singing": "all notes of equal value",
+      "detect": "three ascending heads; the upper two often drawn as a podatus"
+    },
+    {
+      "name": "scandicus flexus",
+      "notes": 4,
+      "gabc": "(fghg)",
+      "contour": "ascending then a drop",
+      "singing": "four notes"
+    },
+    {
+      "name": "porrectus flexus",
+      "notes": 4,
+      "gabc": "(hghg)",
+      "contour": "down, up, down",
+      "singing": "four notes: high, low, high, low",
+      "description": "The porrectus with a fourth note falling from it. The third note hangs beside the ribbon's end rather than directly above it.",
+      "detect": {
+        "ribbon": "As the porrectus: swoosh from top left down to bottom right.",
+        "third_note": "Carries a stem on its LEFT which joins the ribbon's end, so it sits BESIDE that end rather than on top of it.",
+        "fourth_note": "The third note's RIGHT stem is the fourth note's left stem - the two hang from the same stroke."
+      }
+    },
+    {
+      "name": "salicus",
+      "notes": 3,
+      "gabc": "(fgoh)",
+      "contour": "ascending",
+      "singing": "the LAST TWO notes form a podatus; the note marked with the ictus is lengthened",
+      "detect": "three ascending notes, the middle one an oriscus",
+      "variant": {
+        "condition": "when the first interval of the salicus is a fifth",
+        "singing": "the FIRST TWO notes form the podatus; the note marked with the ictus is lengthened"
+      }
+    },
+    {
+      "name": "distropha",
+      "aka": [
+        "bistropha"
+      ],
+      "notes": 2,
+      "gabc": "(gsgs)",
+      "contour": "repeated same pitch",
+      "singing": "repeated notes sung as a SINGLE note of double length",
+      "detect": "two detached commas at the same position"
+    },
+    {
+      "name": "tristropha",
+      "notes": 3,
+      "gabc": "(gsgsgs)",
+      "contour": "repeated same pitch",
+      "singing": "repeated notes sung as a SINGLE note of triple length",
+      "detect": "three detached commas at the same position"
+    },
+    {
+      "name": "pressus",
+      "notes": 3,
+      "gabc": "(ghog)",
+      "contour": "meeting at the same pitch",
+      "singing": "repeated notes sung as a SINGLE note of double length",
+      "detect": "notes meeting at one position, typically via an oriscus"
+    },
+    {
+      "name": "quilisma group",
+      "notes": 3,
+      "gabc": "(fgwh)",
+      "contour": "ascending",
+      "singing": "the note BEFORE the quilisma is expressed (lengthened)",
+      "detect": "jagged note as the middle of three ascending"
+    },
+    {
+      "name": "epiphonus",
+      "notes": 2,
+      "gabc": "(-eg)",
+      "contour": "ascending",
+      "singing": "a podatus whose lower note is a small liquescent",
+      "detect": "stacked pair where the LOWER head is reduced; fused into one glyph",
+      "note": "At render resolution this is not reliably separable from a plain podatus by measurement alone — see pipeline/staffread.py APPLY_EPIPHONUS."
+    },
+    {
+      "name": "cephalicus",
+      "notes": 2,
+      "gabc": "(hg~)",
+      "contour": "descending",
+      "singing": "a clivis whose second note is a small liquescent",
+      "detect": "descending pair where the SECOND head is reduced"
+    },
+    {
+      "name": "torculus resupinus",
+      "gabc": "(ghgh)",
+      "notes": 4,
+      "contour": "up, down, up",
+      "singing": "four notes: low, high, low, high",
+      "description": "A torculus with a fourth note rising from it.",
+      "detect": {
+        "outline": "torculus followed by a ribbon up to the last note"
+      }
+    },
+    {
+      "name": "climacus resupinus",
+      "gabc": "(hgfg)",
+      "notes": 4,
+      "contour": "down, down, up",
+      "singing": "a descending run that turns back up at the end",
+      "description": "A climacus whose last note rises again.",
+      "detect": {
+        "outline": "diamonds descending, then a square rising at the end"
+      }
+    },
+    {
+      "name": "porrectus flexus resupinus",
+      "gabc": "(hghgh)",
+      "notes": 5,
+      "contour": "down, up, down, up",
+      "singing": "five notes alternating down and up",
+      "description": "The porrectus flexus with a fifth note rising from it. Rare.",
+      "detect": {
+        "ribbon": "As the porrectus, with two further notes hanging from stems."
+      }
+    },
+    {
+      "name": "repercussion",
+      "gabc": "(gg)",
+      "notes": 2,
+      "contour": "same pitch",
+      "singing": "the same note struck again",
+      "description": "Two or more heads at ONE pitch that are not strophae. Written as repeated letters.",
+      "detect": {
+        "outline": "square heads level with one another, side by side"
+      }
+    },
+    {
+      "name": "compound neume",
+      "gabc": "",
+      "notes": 0,
+      "contour": "varies",
+      "singing": "varies",
+      "description": "Not a named figure: a run of notes in one glyph whose contour matches no standard neume. Usually a longer melisma, sometimes a sign that the grouping was read wrongly.",
+      "detect": {
+        "note": "Reported when the contour matches no catalogued form."
+      }
+    }
+  ],
+  "divisiones": [
+    {
+      "name": "virgula",
+      "gabc": "'",
+      "glyph": "small mark above the staff",
+      "meaning": "brief breath"
+    },
+    {
+      "name": "quarter_bar",
+      "gabc": ",",
+      "glyph": "stroke through the top line only",
+      "span_units": [
+        -0.43,
+        0.6
+      ]
+    },
+    {
+      "name": "half_bar",
+      "gabc": ";",
+      "glyph": "stroke spanning the middle of the staff",
+      "span_units": [
+        0.52,
+        2.7
+      ]
+    },
+    {
+      "name": "full_bar",
+      "gabc": ":",
+      "glyph": "stroke crossing all four lines",
+      "span_units": [
+        0.0,
+        3.07
+      ]
+    },
+    {
+      "name": "double_bar",
+      "gabc": "::",
+      "glyph": "two full strokes side by side",
+      "meaning": "end of the chant"
+    },
+    {
+      "name": "dotted_bar",
+      "gabc": ":?",
+      "glyph": "full-height bar drawn as separated segments"
+    },
+    {
+      "name": "numbered_variants",
+      "gabc": ";1 ;2 ;3 ;4 ;5 ;6",
+      "meaning": "typographic variants of the half bar"
+    }
+  ],
+  "non_notation": {
+    "custos": {
+      "glyph": "small guide note at the very end of a staff line",
+      "meaning": "previews the first note of the NEXT line",
+      "rule": "NOT sung. Never transcribe it."
+    },
+    "clef": {
+      "c_clef": {
+        "gabc": "c1 c2 c3 c4",
+        "glyph": "two stacked bars"
+      },
+      "f_clef": {
+        "gabc": "f1 f2 f3 f4",
+        "glyph": "compact body with a stem"
+      },
+      "flat_clef": {
+        "gabc": "cb3",
+        "glyph": "clef followed by a flat"
+      },
+      "rule": "The number is the staff LINE the clef sits on, counted 1-4 from the bottom."
+    },
+    "accidentals": {
+      "flat": "x",
+      "natural": "y",
+      "sharp": "#",
+      "rule": "Written as its own entry giving the position it sits on, before the note it affects: (ixhih)"
+    },
+    "initial": {
+      "glyph": "very large decorated capital standing left of the clef",
+      "rule": "It is the first letter of the first word. The printed lyric line continues without it."
+    },
+    "annotation": {
+      "glyph": "small text left of the staff, above the initial, usually TWO lines",
+      "examples": [
+        "Ant.",
+        "8 g.",
+        "T. pereg."
+      ],
+      "gabc": "annotation: Ant.;",
+      "rule": "Expect two lines unless only one is present."
+    },
+    "verse_reference": {
+      "glyph": "small text at the top RIGHT of the page",
+      "examples": [
+        "Ps 141,6"
+      ],
+      "rule": "Reference apparatus. Not annotation, not notation."
+    }
+  }
+}

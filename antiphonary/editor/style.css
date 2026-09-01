@@ -1,0 +1,429 @@
+/* Antiphonary Scanner viewer. Plain and legible; no framework. */
+
+* { box-sizing: border-box; }
+
+:root {
+  --border: #d5d2ca;
+  --paper: #faf9f6;
+  --panel: #ffffff;
+  --ink: #26241f;
+  --muted: #8a857a;
+  --accent: #7a2e2e;        /* rubric red */
+  --accent-soft: #f3e4e4;
+  --ok: #3a6b3a;
+  --partial: #9a6b1f;
+  --skip: #2f4f7a;         /* pages that needed no transcription */
+  --skip-soft: #e3e9f2;
+}
+
+html, body {
+  margin: 0;
+  height: 100%;
+  font: 14px/1.45 Georgia, 'Times New Roman', serif;
+  color: var(--ink);
+  background: var(--paper);
+}
+
+header {
+  display: flex;
+  align-items: baseline;
+  gap: 24px;
+  padding: 10px 16px;
+  border-bottom: 2px solid var(--accent);
+  background: var(--panel);
+  flex-wrap: wrap;
+}
+
+h1 { font-size: 18px; margin: 0; color: var(--accent); }
+h2 { font-size: 13px; margin: 0; text-transform: uppercase; letter-spacing: 0.06em; }
+h3 { font-size: 12px; margin: 8px 0 4px; }
+
+.folders {
+  display: flex;
+  gap: 12px;
+  align-items: end;
+  flex-wrap: wrap;
+  flex: 1;
+}
+
+.folders label { display: flex; flex-direction: column; font-size: 11px; color: var(--muted); }
+.folders input { width: 320px; }
+
+input[type="text"], select, textarea {
+  font: 13px/1.4 Consolas, 'Courier New', monospace;
+  padding: 4px 6px;
+  border: 1px solid var(--border);
+  border-radius: 3px;
+  background: #fff;
+  color: var(--ink);
+}
+
+button {
+  font: inherit;
+  font-size: 13px;
+  padding: 4px 12px;
+  border: 1px solid var(--border);
+  border-radius: 3px;
+  background: #f1efe9;
+  cursor: pointer;
+}
+button:hover { background: #e7e4db; }
+button.primary { background: var(--accent); color: #fff; border-color: var(--accent); }
+button.primary:hover { background: #642525; }
+button:disabled { opacity: 0.5; cursor: default; }
+/* Skipping is the commonest outcome of walking a book, so the two skip
+   buttons read as one pair and stay distinct from Export. */
+button.skip { background: var(--skip); color: #fff; border-color: var(--skip); }
+button.skip:hover { background: #26405f; }
+
+.muted { color: var(--muted); font-size: 12px; }
+.req { color: var(--accent); font-size: 10px; }
+.hidden { display: none !important; }
+
+main {
+  display: flex;
+  height: calc(100% - 62px);
+}
+
+/* ---- file list ---- */
+
+#file-pane {
+  width: 270px;
+  min-width: 200px;
+  border-right: 1px solid var(--border);
+  background: var(--panel);
+  overflow-y: auto;
+  padding: 10px;
+}
+
+#file-pane h2 { display: flex; justify-content: space-between; align-items: center; }
+#file-pane button { padding: 1px 7px; }
+
+#file-list { list-style: none; margin: 8px 0 0; padding: 0; }
+
+#file-list li {
+  padding: 5px 7px;
+  border-radius: 3px;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  gap: 6px;
+  align-items: baseline;
+  font-size: 12.5px;
+  word-break: break-all;
+}
+#file-list li:hover { background: var(--accent-soft); }
+#file-list li.selected { background: var(--accent-soft); outline: 1px solid var(--accent); }
+
+.status-badge {
+  font-size: 10px;
+  padding: 1px 6px;
+  border-radius: 8px;
+  white-space: nowrap;
+  border: 1px solid var(--border);
+  color: var(--muted);
+}
+.status-badge.done { background: #e4efe4; color: var(--ok); border-color: var(--ok); }
+.status-badge.partial { background: #f5ecda; color: var(--partial); border-color: var(--partial); }
+.status-badge.exported { background: #e8eaf2; color: #37466b; border-color: #37466b; }
+.status-badge.skip-grego,
+.status-badge.skip-nochant {
+  background: var(--skip-soft); color: var(--skip); border-color: var(--skip);
+}
+
+/* ---- work area ---- */
+
+#work-pane {
+  flex: 1;
+  display: flex;
+  min-width: 0;
+}
+
+#viewer-block {
+  flex: 1.2;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  border-right: 1px solid var(--border);
+}
+
+.pane-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 12px;
+  border-bottom: 1px solid var(--border);
+  background: var(--panel);
+}
+
+.controls { display: flex; gap: 12px; align-items: center; }
+.toggle { display: flex; gap: 5px; align-items: center; font-size: 12.5px; }
+
+#viewer-scroll {
+  flex: 1;
+  overflow: auto;
+  background: #efedE7;
+  padding: 12px;
+}
+
+/* The stage wraps image and hotspots so the two share a coordinate origin;
+   it shrink-wraps the image rather than filling the scroll pane. */
+#page-stage {
+  position: relative;
+  display: inline-block;
+  line-height: 0;
+}
+
+#page-image {
+  display: block;
+  max-width: 100%;
+  box-shadow: 0 1px 6px rgba(0,0,0,0.25);
+  background: #fff;
+}
+
+#note-hotspots {
+  position: absolute;
+  inset: 0 auto auto 0;
+  pointer-events: none;   /* only the buttons inside should catch clicks */
+}
+
+.hotspot {
+  position: absolute;
+  pointer-events: auto;
+  padding: 0;
+  border: 1.5px solid transparent;
+  border-radius: 3px;
+  background: transparent;
+  cursor: pointer;
+  transition: background 0.08s, border-color 0.08s;
+}
+
+.hotspot:hover { border-color: rgba(122,46,46,0.85); background: rgba(122,46,46,0.14); }
+.hotspot.active { border-color: var(--accent); background: rgba(122,46,46,0.28); }
+.hotspot:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+
+/* A ring on every kind the plain overlay does not already colour, so the
+   unusual notes are findable without clicking through the page. */
+.hotspot.kind-quilisma,
+.hotspot.kind-oriscus,
+.hotspot.kind-stropha,
+.hotspot.kind-virga,
+.hotspot.kind-cavum { border-color: rgba(30,90,150,0.55); }
+
+/* The porrectus family gets its own mark: its first two notes are drawn as
+   one ribbon rather than as heads, so seeing which notes the engine assigned
+   to it is the quickest way to check the reading. */
+.hotspot[class*="figure-porrectus"] {
+  border-color: rgba(150,90,20,0.75);
+  border-style: dashed;
+}
+
+#note-info {
+  border-top: 1px solid var(--border);
+  background: var(--panel);
+  padding: 10px 12px 12px;
+  position: relative;
+  max-height: 34%;
+  overflow: auto;
+}
+
+#note-info-close {
+  position: absolute;
+  top: 6px; right: 8px;
+  border: none; background: none;
+  font-size: 18px; line-height: 1;
+  color: var(--muted); cursor: pointer;
+}
+
+.note-info-head { display: flex; align-items: baseline; gap: 8px; }
+#note-info-name {
+  font-size: 16px; color: var(--accent);
+  text-transform: capitalize; font-weight: bold;
+}
+.pill {
+  font-family: 'Consolas', monospace;
+  font-size: 12px;
+  background: var(--accent-soft);
+  border-radius: 3px;
+  padding: 1px 6px;
+}
+#note-info-desc { margin: 6px 0 8px; }
+
+#note-info-detail {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  gap: 2px 12px;
+  margin: 0;
+  font-size: 12.5px;
+}
+#note-info-detail dt { color: var(--muted); }
+#note-info-detail dd { margin: 0; }
+
+#pdf-pages {
+  border-top: 1px solid var(--border);
+  background: var(--panel);
+  max-height: 140px;
+  overflow-y: auto;
+  padding: 4px 12px 8px;
+}
+#pdf-page-list { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 4px; }
+#pdf-page-list li {
+  padding: 2px 8px; border: 1px solid var(--border); border-radius: 3px;
+  cursor: pointer; font-size: 12px;
+}
+#pdf-page-list li:hover { background: var(--accent-soft); }
+#pdf-page-list li.selected { background: var(--accent); color: #fff; }
+
+/* ---- editor column ---- */
+
+#editor-block {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  min-width: 380px;
+  max-width: 620px;
+}
+
+#render-pane {
+  flex: 1.1;
+  display: flex;
+  flex-direction: column;
+  border-bottom: 1px solid var(--border);
+  min-height: 140px;
+}
+
+#chant-render {
+  flex: 1;
+  overflow: auto;
+  background: #fff;
+  padding: 14px;
+}
+#chant-render svg { max-width: 100%; height: auto; }
+#chant-render .render-error {
+  color: var(--accent);
+  font-size: 12.5px;
+  white-space: pre-wrap;
+  font-family: Consolas, monospace;
+}
+
+#gabc-pane {
+  flex: 1.2;
+  display: flex;
+  flex-direction: column;
+  border-bottom: 1px solid var(--border);
+  min-height: 150px;
+}
+
+#gabc-editor {
+  flex: 1;
+  resize: none;
+  border: none;
+  border-radius: 0;
+  padding: 10px 12px;
+  background: #fffdf6;
+}
+#gabc-editor:focus { outline: 2px solid var(--accent-soft); outline-offset: -2px; }
+
+#export-pane {
+  padding: 10px 12px;
+  background: var(--panel);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+#export-pane .row { display: flex; gap: 14px; align-items: end; flex-wrap: wrap; }
+#export-pane label { display: flex; flex-direction: column; font-size: 11px; color: var(--muted); gap: 2px; }
+#export-pane input[type="text"] { width: 200px; }
+
+/* Accidentals are not notes. An applied one is written into the GABC; a
+   suggestion is shown for judgement only, so the two must not look alike. */
+.hotspot.accidental { border-radius: 50%; }
+.hotspot.accidental.applied {
+  border-color: rgba(40,110,60,0.85);
+  background: rgba(40,110,60,0.12);
+}
+.hotspot.accidental.suggested {
+  border-color: rgba(150,140,40,0.7);
+  border-style: dotted;
+}
+
+/* Problems found in the GABC itself, listed under the editor. These are
+   things that are silently wrong rather than invalid - an empty () is a
+   syllable whose note was never detected, and a second asterisk is one the
+   page does not have - so they need saying out loud or they ship. */
+.issues {
+  list-style: none;
+  margin: 6px 0 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.issues li {
+  font-size: 12px;
+  line-height: 1.35;
+  padding: 5px 8px;
+  border-left: 3px solid var(--partial);
+  background: #fdf6e8;
+  color: var(--ink);
+  border-radius: 0 3px 3px 0;
+}
+
+.issues li.warn { border-left-color: var(--partial); }
+.issues li.error {
+  border-left-color: var(--accent);
+  background: var(--accent-soft);
+}
+
+
+/* One button per chant found on the page. A page of an antiphonale often
+   carries two, and exporting the page as one file would be exporting two
+   chants glued together. */
+.chant-picker {
+  display: inline-flex;
+  gap: 4px;
+  align-items: center;
+  margin-left: 8px;
+}
+
+.chant-picker .label { font-size: 11px; color: var(--muted); }
+
+.chant-picker button {
+  padding: 2px 8px;
+  font-size: 11px;
+}
+
+.chant-picker button.active {
+  background: var(--accent);
+  color: #fff;
+  border-color: var(--accent);
+}
+
+/* ---- GregoBase page context ---- */
+
+/* What GregoBase already holds for the page on screen. Sits between the
+   controls and the page so it is read before transcribing, not after. */
+#gregobase-bar {
+  padding: 6px 12px;
+  border-bottom: 1px solid var(--border);
+  background: var(--panel);
+  font-size: 12.5px;
+  line-height: 1.5;
+}
+#gregobase-bar.hole {
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+#gregobase-bar a { color: var(--accent); }
+#gregobase-bar .usage { color: var(--muted); }
+
+/* The printed page number, which is what the GregoBase index keys on —
+   page_007.png is p.9. */
+.page-number {
+  font-size: 11px;
+  color: var(--muted);
+  white-space: nowrap;
+  margin-left: auto;
+}

@@ -1,0 +1,14 @@
+{
+  "c": {
+    "source_chant": 4483,
+    "clef": "c4",
+    "anchor_y": 40.0,
+    "ref_spacing": 32.0
+  },
+  "f": {
+    "source_chant": 4470,
+    "clef": "f3",
+    "anchor_y": 40.0,
+    "ref_spacing": 32.0
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "C": {
+    "height": 96,
+    "letter": "C",
+    "ref_height": 96,
+    "source_chant": 16101,
+    "width": 83
+  },
+  "D": {
+    "height": 96,
+    "letter": "D",
+    "ref_height": 96,
+    "source_chant": 8044,
+    "width": 94
+  },
+  "E": {
+    "height": 96,
+    "letter": "E",
+    "ref_height": 96,
+    "source_chant": 4396,
+    "width": 76
+  },
+  "H": {
+    "height": 96,
+    "letter": "H",
+    "ref_height": 96,
+    "source_chant": 4308,
+    "width": 101
+  },
+  "I": {
+    "height": 96,
+    "letter": "I",
+    "ref_height": 96,
+    "source_chant": 17637,
+    "width": 44
+  },
+  "N": {
+    "height": 96,
+    "letter": "N",
+    "ref_height": 96,
+    "source_chant": 4483,
+    "width": 99
+  },
+  "O": {
+    "height": 96,
+    "letter": "O",
+    "ref_height": 96,
+    "source_chant": 4470,
+    "width": 90
+  },
+  "P": {
+    "height": 96,
+    "letter": "P",
+    "ref_height": 96,
+    "source_chant": 10076,
+    "width": 74
+  },
+  "Q": {
+    "height": 96,
+    "letter": "Q",
+    "ref_height": 96,
+    "source_chant": 15755,
+    "width": 72
+  },
+  "S": {
+    "height": 96,
+    "letter": "S",
+    "ref_height": 96,
+    "source_chant": 16215,
+    "width": 62
+  },
+  "V": {
+    "height": 96,
+    "letter": "V",
+    "ref_height": 96,
+    "source_chant": 16234,
+    "width": 95
+  }
+}

@@ -1,0 +1,23 @@
+# Secrets — never commit. The key belongs in an environment variable or
+# `ant auth login`; this pattern only stops the file that is already here
+# from being committed by accident.
+claude api key.txt
+*.key
+.env
+
+# Intermediates — regenerable from photos/
+antiphonary/work/
+
+# The imported CC0 corpus dump (large; re-downloadable)
+antiphonary/corpus/gregobase_online.sql
+
+# The database is regenerable from the corpus + pipeline
+antiphonary/db/antiphonary.sqlite
+
+# Source photographs are in-copyright Solesmes editions — do not commit
+antiphonary/photos/
+
+__pycache__/
+*.pyc
+.venv/
+venv/

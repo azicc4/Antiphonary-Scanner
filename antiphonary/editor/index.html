@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Antiphonary Scanner</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+<header>
+  <h1>Antiphonary Scanner</h1>
+  <div class="folders">
+    <label>Source folder
+      <input id="source-dir" type="text" spellcheck="false"
+             placeholder="C:\path\to\photos">
+    </label>
+    <label>Export folder
+      <input id="export-dir" type="text" spellcheck="false"
+             placeholder="C:\path\to\gabc-out">
+    </label>
+    <button id="apply-folders">Apply</button>
+    <span id="folder-status" class="muted"></span>
+  </div>
+</header>
+
+<main>
+  <aside id="file-pane">
+    <h2>Files <button id="refresh-files" title="Reload the file list">⟳</button></h2>
+    <ul id="file-list"></ul>
+  </aside>
+
+  <section id="work-pane">
+    <div id="viewer-block">
+      <div class="pane-head">
+        <h2 id="viewer-title">Source</h2>
+        <div class="controls">
+          <label class="toggle">
+            <input id="overlay-toggle" type="checkbox" checked>
+            recognition overlay
+          </label>
+          <button id="load-page" class="primary"
+                  title="Clear the previous page and load this one">Load</button>
+          <button id="run-detect" title="Run staff and note detection">Detect</button>
+          <label class="toggle">
+            <input id="identify-toggle" type="checkbox" checked>
+            click notes to identify
+          </label>
+          <span id="detect-status" class="muted"></span>
+        </div>
+      </div>
+      <div id="gregobase-bar" class="hidden"></div>
+      <div id="viewer-scroll">
+        <div id="page-stage">
+          <img id="page-image" alt="">
+          <div id="note-hotspots"></div>
+        </div>
+      </div>
+
+      <div id="note-info" class="hidden">
+        <button id="note-info-close" title="Close">×</button>
+        <div class="note-info-head">
+          <span id="note-info-name">—</span>
+          <span id="note-info-gabc" class="pill"></span>
+        </div>
+        <p id="note-info-desc" class="muted"></p>
+        <dl id="note-info-detail"></dl>
+      </div>
+      <div id="pdf-pages" class="hidden">
+        <h3>Pages</h3>
+        <ul id="pdf-page-list"></ul>
+      </div>
+    </div>
+
+    <div id="editor-block">
+      <div id="render-pane">
+        <div class="pane-head"><h2>GABC render</h2>
+          <span id="render-status" class="muted"></span>
+        </div>
+        <div id="chant-render"></div>
+      </div>
+
+      <div id="gabc-pane">
+        <div class="pane-head"><h2>GABC editor</h2>
+          <button id="use-skeleton" title="Replace the editor with the detector's draft">
+            Use detected skeleton</button>
+          <span id="chant-picker" class="chant-picker"></span>
+        </div>
+        <textarea id="gabc-editor" spellcheck="false"
+placeholder="name: ...;
+%%
+(c4) ..."></textarea>
+        <ul id="gabc-issues" class="issues"></ul>
+      </div>
+
+      <div id="export-pane">
+        <div class="row">
+          <label>Source (book + page) <span class="req">required</span>
+            <input id="export-source" type="text" placeholder="e.g. AR II p.45">
+          </label>
+          <label>Export file name
+            <input id="export-name" type="text" placeholder="e.g. o-oriens.gabc">
+          </label>
+        </div>
+        <div class="row">
+          <label class="toggle">
+            <input id="carries-over" type="checkbox">
+            chant carries over to next page?
+          </label>
+          <label>Continue into
+            <select id="continue-into">
+              <option value="">— new file —</option>
+            </select>
+          </label>
+          <label id="continue-mode-label" class="hidden">Mode
+            <select id="continue-mode">
+              <option value="append">append (this page comes after)</option>
+              <option value="prepend">prepend (this page comes before)</option>
+            </select>
+          </label>
+        </div>
+        <div class="row">
+          <button id="export-button" class="primary">Export .gabc</button>
+          <button id="mark-done">Mark raw file done</button>
+          <span id="export-status" class="muted"></span>
+        </div>
+        <div class="row">
+          <button id="skip-grego" class="skip"
+                  title="Everything printed on this page is already on GregoBase — nothing to transcribe">Skip &mdash; Grego Done</button>
+          <button id="skip-nochant" class="skip"
+                  title="This page holds no chant notation — rubrics, psalmody or index matter">Skip &mdash; No Chant</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<script src="/vendor/exsurge.js"></script>
+<script src="/app.js"></script>
+</body>
+</html>
