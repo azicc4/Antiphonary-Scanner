@@ -104,17 +104,24 @@ good enough that, even with perfect OCR and perfect note-to-syllable
 assignment, this design tops out near **94.6%** — so past that point it would
 need a different kind of note detector, not more tuning.
 
-The single biggest available improvement is the OCR. Windows' recogniser has no
-Latin model and only English is installed here, which is why it reads *fecimus*
-as *iecimus*. Installing a Romance-language model — Italian is closest to
-Latin's spelling — should help. From an **administrator** PowerShell:
+Most of what is left is the OCR. Windows has no Latin model, so the lyrics are
+read with the English one, which is why it turns *fecimus* into *iecimus* and
+*princí-* into *princf-*.
 
-```powershell
-Add-WindowsCapability -Online -Name "Language.OCR~~~it-IT~0.0.1.0"
-```
+**Installing Italian does not fix this — it was tried and measured.** Italian
+shares Latin's alphabet and looked like the obvious substitute, but:
 
-Then add `"it"` to `_LANG_PREFERENCE` in `antiphonary/pipeline/lyrics.py` and
-re-run the evaluations.
+| | corpus | benchmark | AR pages |
+|---|---|---|---|
+| English (what ships) | **86.4%** | **88.2%** | **86.0%** |
+| Italian instead | 85.4% | 87.3% | 85.9% |
+| both, merged | 86.4% | 88.2% | 86.0% |
+
+Italian resolves letters better where it reads a word at all, but finds *fewer
+words* — syllables found drop from 93.5% to 92.3% — and the words it adds on
+top of English sit where English had already found one. Better letters alone
+change nothing; the bottleneck is which words get found at all. Any future
+language pack should be judged on that, not on how it spells.
 
 ## Reading a page with Claude (optional)
 

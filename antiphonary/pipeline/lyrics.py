@@ -33,8 +33,29 @@ from pipeline import lexicon  # noqa: E402
 CONFUSIONS = str.maketrans({
     "6": "ó", "0": "o", "1": "l", "5": "s", "£": "L",
     "å": "á", "ä": "á", "ü": "ú", "ö": "ó", "ë": "é", "ï": "í",
+    # Latin liturgical books mark the stressed syllable with an acute and
+    # never use a circumflex, so this direction is always the right one.
+    "â": "á", "ê": "é", "î": "í", "ô": "ó", "û": "ú",
 })
 
+# Which OCR model reads the lyrics. There is no Latin model - Windows does
+# not ship one - so the question is which of the languages it does ship
+# comes closest, and the answer measured out as "none of them".
+#
+# Italian looked the obvious candidate: it shares Latin's alphabet and
+# syllable shapes, where the English model turns `fecimus` into `iecimus`
+# and `princí-` into `princf-`. Installed (`Language.OCR~~~it-IT`) and
+# measured on the corpus, benchmark and AR pages, both ways round:
+#
+#   as the only model   syllables found 93.5% -> 92.3%, corpus 86.4% ->
+#                       85.4%, benchmark 88.2% -> 87.3%, PDF 86.0% -> 85.9%
+#   merged with en-US   corpus 86.4%, benchmark 88.2%, PDF 86.0% - every
+#                       figure identical, for twice the OCR time
+#
+# It resolves letters better where it reads a word at all and finds fewer
+# words, and the words it does add sit on top of ones English already
+# found. Do not reach for another language pack without evidence that it
+# fixes the FINDING of words; better letters on their own change nothing.
 _LANG_PREFERENCE = ("la", "en-US", "en")
 
 
